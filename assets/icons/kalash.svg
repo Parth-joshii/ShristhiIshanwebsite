@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" class="kalash-svg">
+  <defs>
+    <linearGradient id="kalashGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF3C4"/>
+      <stop offset="35%" stop-color="#E5B246"/>
+      <stop offset="75%" stop-color="#B88A2E"/>
+      <stop offset="100%" stop-color="#6F4800"/>
+    </linearGradient>
+    <linearGradient id="leafGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#558B2F"/>
+      <stop offset="50%" stop-color="#33691E"/>
+      <stop offset="100%" stop-color="#1B5E20"/>
+    </linearGradient>
+    <linearGradient id="coconutBrown" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8D6E63"/>
+      <stop offset="50%" stop-color="#5D4037"/>
+      <stop offset="100%" stop-color="#3E2723"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Mango Leaves (5 Sacred Amra Pallav) -->
+  <!-- Left Outer Leaf -->
+  <path d="M42 45 C30 35 22 25 18 18 C26 24 38 32 44 42 Z" fill="url(#leafGreen)" stroke="#2E5A17" stroke-width="0.8"/>
+  <path d="M44 42 Q30 28 18 18" stroke="#7CB342" stroke-width="0.6"/>
+
+  <!-- Right Outer Leaf -->
+  <path d="M58 45 C70 35 78 25 82 18 C74 24 62 32 56 42 Z" fill="url(#leafGreen)" stroke="#2E5A17" stroke-width="0.8"/>
+  <path d="M56 42 Q70 28 82 18" stroke="#7CB342" stroke-width="0.6"/>
+
+  <!-- Left Inner Leaf -->
+  <path d="M46 42 C38 28 32 18 30 10 C38 18 46 28 48 38 Z" fill="url(#leafGreen)" stroke="#2E5A17" stroke-width="0.8"/>
+
+  <!-- Right Inner Leaf -->
+  <path d="M54 42 C62 28 68 18 70 10 C62 18 54 28 52 38 Z" fill="url(#leafGreen)" stroke="#2E5A17" stroke-width="0.8"/>
+
+  <!-- Center Leaf -->
+  <path d="M49 38 C47 22 48 12 50 6 C52 12 53 22 51 38 Z" fill="url(#leafGreen)" stroke="#2E5A17" stroke-width="0.8"/>
+
+  <!-- Sacred Coconut (Shripal) -->
+  <ellipse cx="50" cy="30" rx="13" ry="15" fill="url(#coconutBrown)" stroke="#2E1C14" stroke-width="1.2"/>
+  <!-- Coconut Crown / Tuft -->
+  <path d="M47 16 C48 11 50 8 50 6 C50 8 52 11 53 16 Z" fill="#4E342E"/>
+  <!-- Auspicious Tilak on Coconut -->
+  <circle cx="50" cy="27" r="2.2" fill="#D32F2F"/>
+  <circle cx="50" cy="27" r="1" fill="#FFEB3B"/>
+
+  <!-- Kalash Pot Neck & Rim -->
+  <ellipse cx="50" cy="46" rx="20" ry="5.5" fill="url(#kalashGold)" stroke="#8C651A" stroke-width="1.2"/>
+  <path d="M30 46 L34 52 L66 52 L70 46 Z" fill="url(#kalashGold)"/>
+  <ellipse cx="50" cy="52" rx="17" ry="3.5" fill="#B38018"/>
+
+  <!-- Sacred Red Mauli Cord around Neck -->
+  <rect x="33" y="50" width="34" height="3" rx="1.5" fill="#C62828"/>
+  <line x1="38" y1="50" x2="38" y2="53" stroke="#FFD54F" stroke-width="1"/>
+  <line x1="44" y1="50" x2="44" y2="53" stroke="#FFD54F" stroke-width="1"/>
+  <line x1="50" y1="50" x2="50" y2="53" stroke="#FFD54F" stroke-width="1"/>
+  <line x1="56" y1="50" x2="56" y2="53" stroke="#FFD54F" stroke-width="1"/>
+  <line x1="62" y1="50" x2="62" y2="53" stroke="#FFD54F" stroke-width="1"/>
+
+  <!-- Main Kalash Pot Belly -->
+  <path d="M33 53 C22 62 20 78 30 87 C36 92 42 94 50 94 C58 94 64 92 70 87 C80 78 78 62 67 53 Z" fill="url(#kalashGold)" stroke="#8C651A" stroke-width="1.4"/>
+
+  <!-- Auspicious Swastika / Sacred Emblem Engraved on Pot -->
+  <g stroke="#9E1B2A" stroke-width="1.8" stroke-linecap="round" opacity="0.9">
+    <!-- Vertical & Horizontal Axis -->
+    <line x1="50" y1="64" x2="50" y2="82"/>
+    <line x1="41" y1="73" x2="59" y2="73"/>
+    <!-- Arms -->
+    <line x1="50" y1="64" x2="56" y2="64"/>
+    <line x1="59" y1="73" x2="59" y2="79"/>
+    <line x1="50" y1="82" x2="44" y2="82"/>
+    <line x1="41" y1="73" x2="41" y2="67"/>
+    <!-- 4 Auspicious Dots -->
+    <circle cx="45" cy="68" r="0.9" fill="#9E1B2A"/>
+    <circle cx="55" cy="68" r="0.9" fill="#9E1B2A"/>
+    <circle cx="45" cy="78" r="0.9" fill="#9E1B2A"/>
+    <circle cx="55" cy="78" r="0.9" fill="#9E1B2A"/>
+  </g>
+
+  <!-- Pedestal Base -->
+  <ellipse cx="50" cy="93" rx="16" ry="3" fill="#6F4800"/>
+</svg>

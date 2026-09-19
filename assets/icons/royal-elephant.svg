@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100" fill="none" class="royal-elephant-svg">
+  <defs>
+    <linearGradient id="elephantGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF5D2"/>
+      <stop offset="40%" stop-color="#D4AF37"/>
+      <stop offset="85%" stop-color="#8F5E16"/>
+    </linearGradient>
+    <linearGradient id="jhoolVelvet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A52A3A"/>
+      <stop offset="50%" stop-color="#7B1123"/>
+      <stop offset="100%" stop-color="#4F0512"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Caparisoned Royal Elephant Silhouette & Engravings -->
+  <g fill="none" stroke="url(#elephantGold)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Body Outline -->
+    <path d="M102 68 C105 52 98 42 86 38 C80 32 76 28 66 28 C60 28 54 30 48 34 C44 26 36 22 28 24 C20 26 14 36 12 50 C10 62 14 74 16 86 L26 86 C27 76 28 72 32 72 C36 72 37 76 38 86 L48 86 C49 75 52 70 58 70 C64 70 65 75 66 86 L76 86 C77 74 80 72 84 72 C88 72 90 76 92 86 L100 86 C102 80 101 74 102 68 Z"/>
+
+    <!-- Auspicious Raised Trunk -->
+    <path d="M14 44 C12 36 10 26 12 18 C14 12 20 10 23 14 C25 18 20 22 18 26 C16 30 18 36 20 40"/>
+
+    <!-- Tusk -->
+    <path d="M22 46 C25 46 30 43 32 38" stroke="#FFF9EB" stroke-width="2.2"/>
+
+    <!-- Ear Outline & Ornament -->
+    <path d="M46 36 C42 42 40 52 46 58 C52 62 58 56 56 46 C54 38 50 34 46 36 Z"/>
+    <path d="M47 42 C45 46 45 50 48 53" stroke-width="1.2"/>
+
+    <!-- Eye & Tilak -->
+    <circle cx="32" cy="34" r="1.5" fill="#D4AF37"/>
+    <path d="M28 28 Q31 30 34 28" stroke-width="1.2"/>
+
+    <!-- Head Adornment (Mukut / Matha Patti) -->
+    <path d="M24 24 Q30 26 36 24" stroke-width="2"/>
+    <circle cx="30" cy="22" r="1.5" fill="#D4AF37"/>
+  </g>
+
+  <!-- Ornate Jhool (Decorative Royal Saddle Blanket) -->
+  <path d="M48 42 C54 41 74 41 80 43 C84 56 82 66 78 68 C68 70 56 70 48 68 C46 62 45 50 48 42 Z" fill="url(#jhoolVelvet)" stroke="url(#elephantGold)" stroke-width="1.5"/>
+
+  <!-- Gold Fringe & Lotus Pattern on Blanket -->
+  <path d="M48 68 Q54 72 60 69 Q66 72 72 69 Q78 72 80 68" stroke="url(#elephantGold)" stroke-width="1.5" fill="none"/>
+  <circle cx="54" cy="55" r="3" stroke="url(#elephantGold)" stroke-width="1.2" fill="none"/>
+  <circle cx="64" cy="55" r="4.5" stroke="url(#elephantGold)" stroke-width="1.2" fill="none"/>
+  <circle cx="74" cy="55" r="3" stroke="url(#elephantGold)" stroke-width="1.2" fill="none"/>
+</svg>

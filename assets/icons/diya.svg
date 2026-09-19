@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" class="diya-svg">
+  <defs>
+    <linearGradient id="brassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FBF0B9"/>
+      <stop offset="40%" stop-color="#D4AF37"/>
+      <stop offset="80%" stop-color="#996515"/>
+      <stop offset="100%" stop-color="#5E3A00"/>
+    </linearGradient>
+    <radialGradient id="flameInner" cx="50%" cy="60%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="30%" stop-color="#FFF275"/>
+      <stop offset="70%" stop-color="#FF8C00"/>
+      <stop offset="100%" stop-color="#E52B50"/>
+    </radialGradient>
+    <radialGradient id="flameGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFAE19" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#FF5722" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#FF9800" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="diyaLightGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Diya Ambient Flame Halo -->
+  <circle cx="50" cy="32" r="22" fill="url(#flameGlow)" class="diya-halo"/>
+
+  <!-- Flame Shape -->
+  <g class="diya-flame-group" filter="url(#diyaLightGlow)">
+    <path d="M50 14 C56 26 60 34 57 42 C54 48 46 48 43 42 C40 34 44 26 50 14 Z" fill="url(#flameInner)" class="diya-flame"/>
+    <ellipse cx="50" cy="38" rx="3.5" ry="6" fill="#FFFFFF" opacity="0.9"/>
+  </g>
+
+  <!-- Wick Tip -->
+  <path d="M50 42 Q51 46 52 48" stroke="#3D1C06" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- Diya Lamp Bowl (Indian Brass Vessel) -->
+  <!-- Base Pedestal -->
+  <path d="M36 78 C36 78 42 84 50 84 C58 84 64 78 64 78 L66 82 C66 83 48 87 34 82 Z" fill="url(#brassGrad)"/>
+  <ellipse cx="50" cy="81" rx="15" ry="2.5" fill="#7A4E08"/>
+
+  <!-- Main Body Vessel -->
+  <path d="M22 55 C22 72 38 78 50 78 C62 78 78 72 78 55 C78 51 68 49 50 49 C32 49 22 51 22 55 Z" fill="url(#brassGrad)" stroke="#8A5A14" stroke-width="1.2"/>
+
+  <!-- Rim Highlight & Engraving -->
+  <ellipse cx="50" cy="53" rx="26" ry="5.5" fill="none" stroke="#FFE898" stroke-width="1.2"/>
+  <path d="M28 55 C34 58 42 59 50 59 C58 59 66 58 72 55" fill="none" stroke="#663E00" stroke-width="1.2"/>
+
+  <!-- Auspicious Embossed Dots on Rim -->
+  <circle cx="34" cy="56" r="1" fill="#FFEAA5"/>
+  <circle cx="42" cy="57.5" r="1" fill="#FFEAA5"/>
+  <circle cx="50" cy="58" r="1.2" fill="#FFEAA5"/>
+  <circle cx="58" cy="57.5" r="1" fill="#FFEAA5"/>
+  <circle cx="66" cy="56" r="1" fill="#FFEAA5"/>
+</svg>

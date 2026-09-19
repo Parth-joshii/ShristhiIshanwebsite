@@ -1,0 +1,183 @@
+/* ==========================================================================
+   ANIMATIONS & ROYAL EFFECTS — SHRISTHI & ISHAN WEDDING
+   Refined, elegant animations focused on Photos and Typography
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. GILDED READING PROGRESS BAR
+   -------------------------------------------------------------------------- */
+.scroll-progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0%;
+  background: linear-gradient(90deg, #D99A16 0%, #ECCB85 50%, #FFD700 100%);
+  box-shadow: 0 0 10px rgba(217, 154, 22, 0.6);
+  z-index: 99999;
+  pointer-events: none;
+  transition: width 0.1s linear;
+}
+
+/* --------------------------------------------------------------------------
+   2. BACKGROUND CALMNESS (REMOVED DISTRACTING PETAL CLUTTER)
+   -------------------------------------------------------------------------- */
+.falling-petals-container {
+  display: none !important;
+}
+
+/* --------------------------------------------------------------------------
+   3. PHOTO ANIMATIONS (ELEGANT LIVING AMBIENCE & GENTLE BREATH)
+   -------------------------------------------------------------------------- */
+/* Couple Photo Subtle Living Breath */
+.hero-illustration {
+  animation: subtlePhotoBreath 10s ease-in-out infinite alternate;
+  transform-origin: center 40%;
+  will-change: transform;
+}
+
+@keyframes subtlePhotoBreath {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.025);
+  }
+}
+
+.hero-illustration-wrapper {
+  will-change: transform, opacity;
+  transition: box-shadow 0.6s ease;
+}
+
+.hero-illustration-wrapper:hover {
+  box-shadow: 0 16px 45px rgba(56, 15, 25, 0.22), 0 0 28px rgba(197, 160, 89, 0.45);
+}
+
+/* Gallery Photo Soft Zoom on Hover */
+.gallery-img {
+  transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1), filter 0.4s ease;
+  will-change: transform;
+}
+
+.gallery-card:hover .gallery-img {
+  transform: scale(1.04);
+}
+
+/* --------------------------------------------------------------------------
+   4. TYPOGRAPHY & TEXT ANIMATIONS
+   -------------------------------------------------------------------------- */
+.hero-names .name-part {
+  display: inline-block;
+  will-change: transform, opacity;
+  text-shadow: 0 2px 8px rgba(139, 30, 63, 0.08);
+}
+
+.hero-names .name-and {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+.hero-tagline {
+  will-change: transform, opacity;
+}
+
+/* Gentle Golden Shimmer for Royal Subtitles */
+.gold-shimmer {
+  background: linear-gradient(90deg, #ECC880 0%, #FFFFFF 50%, #ECC880 100%);
+  background-size: 200% auto;
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: shimmerMove 5s linear infinite;
+}
+
+@keyframes shimmerMove {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+
+/* --------------------------------------------------------------------------
+   5. CALM CARD HOVER & INTERACTION (SUBTLE & REFINED, NO JUMPY BOUNCES)
+   -------------------------------------------------------------------------- */
+.event-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08), 0 0 16px rgba(217, 154, 22, 0.18);
+}
+
+.countdown-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.countdown-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.07), 0 0 14px rgba(217, 154, 22, 0.2);
+}
+
+.gallery-card {
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.gallery-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12), 0 0 20px rgba(217, 154, 22, 0.22);
+}
+
+/* --------------------------------------------------------------------------
+   6. FLOATING AUDIO BUTTON WAVE ANIMATIONS
+   -------------------------------------------------------------------------- */
+@keyframes pulseMusic {
+  0% {
+    box-shadow: 0 0 0 0 rgba(197, 160, 89, 0.6), 0 4px 15px rgba(0, 0, 0, 0.2);
+  }
+  70% {
+    box-shadow: 0 0 0 12px rgba(197, 160, 89, 0), 0 6px 20px rgba(0, 0, 0, 0.25);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(197, 160, 89, 0), 0 4px 15px rgba(0, 0, 0, 0.2);
+  }
+}
+
+.music-btn.playing {
+  animation: pulseMusic 2.4s infinite ease-in-out;
+}
+
+/* --------------------------------------------------------------------------
+   7. SCRATCH CARD CELEBRATION
+   -------------------------------------------------------------------------- */
+.celebration-container {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9999;
+  overflow: hidden;
+}
+
+.celebration-particle {
+  position: absolute;
+  pointer-events: none;
+  border-radius: 2px;
+}
+
+.celebration-particle.confetti {
+  width: clamp(7px, 1.4vw, 11px);
+  height: clamp(7px, 1.4vw, 11px);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+}
+
+.celebration-particle.streamer {
+  width: clamp(4px, 0.8vw, 6px);
+  height: clamp(14px, 2.5vw, 22px);
+  border-radius: 1px;
+}
+
+.celebration-particle.petal {
+  width: clamp(10px, 2vw, 15px);
+  height: clamp(14px, 2.8vw, 20px);
+  border-radius: 60% 0 60% 60%;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+}

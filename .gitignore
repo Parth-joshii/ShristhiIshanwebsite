@@ -1,0 +1,17 @@
+# Dependencies & Temp folders
+node_modules/
+.vercel/
+scratch/
+test_screenshots/
+
+# Unused large source template files in root
+/Beige and Brown Aesthetic*
+
+# Backup files
+*.bak
+*.bak2
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db

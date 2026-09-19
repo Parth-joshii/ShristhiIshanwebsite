@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" class="royal-peacock-svg">
+  <defs>
+    <linearGradient id="peacockGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF5D2"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#8F5E16"/>
+    </linearGradient>
+    <linearGradient id="peacockTeal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00897B"/>
+      <stop offset="60%" stop-color="#004D40"/>
+      <stop offset="100%" stop-color="#1A237E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Flowing Royal Peacock Body & Crest -->
+  <!-- Tail Feathers / Train -->
+  <path d="M42 66 C32 64 20 70 12 84 C24 82 34 84 44 80 C36 84 26 90 22 96 C36 92 48 88 56 76" stroke="url(#peacockGold)" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+  
+  <!-- Feather Eyes -->
+  <circle cx="22" cy="74" r="3.5" fill="url(#peacockTeal)" stroke="url(#peacockGold)" stroke-width="1"/>
+  <circle cx="34" cy="80" r="3" fill="url(#peacockTeal)" stroke="url(#peacockGold)" stroke-width="1"/>
+  <circle cx="28" cy="88" r="2.5" fill="url(#peacockTeal)" stroke="url(#peacockGold)" stroke-width="1"/>
+
+  <!-- Wing -->
+  <path d="M46 54 C38 56 34 68 40 76 C48 78 56 70 54 58 C52 54 48 53 46 54 Z" fill="url(#peacockTeal)" stroke="url(#peacockGold)" stroke-width="1.5"/>
+  <path d="M42 62 C46 66 50 68 52 64" stroke="url(#peacockGold)" stroke-width="1.2"/>
+
+  <!-- S-Curved Graceful Neck & Body -->
+  <path d="M64 26 C64 36 54 42 50 50 C46 58 48 72 56 78 C64 82 72 74 70 62 C68 52 74 44 76 34 C78 26 72 18 64 26 Z" fill="none" stroke="url(#peacockGold)" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Head & Beak -->
+  <path d="M68 20 C66 18 64 18 62 20 C60 22 62 26 65 26" stroke="url(#peacockGold)" stroke-width="1.8" fill="none"/>
+  <path d="M62 21 L56 22 L62 24" stroke="url(#peacockGold)" stroke-width="1.5" fill="none"/>
+  <circle cx="64" cy="22" r="1.2" fill="#D4AF37"/>
+
+  <!-- Crest (Kalgi / Three Feather Plumes) -->
+  <path d="M66 18 Q68 12 70 8" stroke="url(#peacockGold)" stroke-width="1.2"/>
+  <circle cx="70" cy="8" r="1.8" fill="#00897B" stroke="url(#peacockGold)" stroke-width="0.8"/>
+
+  <path d="M68 19 Q72 13 76 10" stroke="url(#peacockGold)" stroke-width="1.2"/>
+  <circle cx="76" cy="10" r="1.8" fill="#00897B" stroke="url(#peacockGold)" stroke-width="0.8"/>
+
+  <path d="M69 20 Q75 16 80 14" stroke="url(#peacockGold)" stroke-width="1.2"/>
+  <circle cx="80" cy="14" r="1.8" fill="#00897B" stroke="url(#peacockGold)" stroke-width="0.8"/>
+</svg>

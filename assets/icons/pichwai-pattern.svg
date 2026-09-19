@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <style>
+      .pichwai-line { stroke: #8C532B; stroke-width: 1.2; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+      .pichwai-fill-subtle { fill: #8C532B; fill-opacity: 0.18; }
+      .pichwai-dot { fill: #8C532B; }
+    </style>
+  </defs>
+
+  <!-- Central Auspicious Pichwai Lotus Blossom -->
+  <g transform="translate(80, 80)">
+    <!-- Central Lotus Petals -->
+    <path d="M0 -32 C-10 -18 -8 -4 0 0 C8 -4 10 -18 0 -32 Z" class="pichwai-line pichwai-fill-subtle"/>
+    <path d="M0 0 C-16 -6 -24 -20 -18 -30 C-10 -22 -4 -12 0 0 Z" class="pichwai-line"/>
+    <path d="M0 0 C16 -6 24 -20 18 -30 C10 -22 4 -12 0 0 Z" class="pichwai-line"/>
+    <path d="M0 0 C-22 0 -32 -10 -30 -22 C-20 -16 -10 -8 0 0 Z" class="pichwai-line"/>
+    <path d="M0 0 C22 0 32 -10 30 -22 C20 -16 10 -8 0 0 Z" class="pichwai-line"/>
+
+    <!-- Calyx & Lotus Base Leaves -->
+    <path d="M-18 6 C-12 14 0 16 0 16 C0 16 12 14 18 6 C12 4 -12 4 -18 6 Z" class="pichwai-line pichwai-fill-subtle"/>
+    <path d="M-28 4 C-20 12 -8 18 0 20 C8 18 20 12 28 4 C18 8 -18 8 -28 4 Z" class="pichwai-line"/>
+
+    <!-- Sacred Bud & Stem -->
+    <path d="M0 16 L0 36" class="pichwai-line"/>
+    <circle cx="0" cy="40" r="2.5" class="pichwai-dot"/>
+
+    <!-- Auspicious Dots -->
+    <circle cx="0" cy="-36" r="2" class="pichwai-dot"/>
+    <circle cx="-22" cy="-33" r="1.5" class="pichwai-dot"/>
+    <circle cx="22" cy="-33" r="1.5" class="pichwai-dot"/>
+  </g>
+
+  <!-- Corner Lotus Floral Motifs (Seamless Repeating Grid) -->
+  <!-- Top Left -->
+  <g transform="translate(0, 0)">
+    <path d="M0 0 C12 4 20 16 16 26 C8 18 4 10 0 0 Z" class="pichwai-line"/>
+    <path d="M0 0 C4 12 16 20 26 16 C18 8 10 4 0 0 Z" class="pichwai-line"/>
+    <circle cx="20" cy="20" r="2" class="pichwai-dot"/>
+  </g>
+
+  <!-- Top Right -->
+  <g transform="translate(160, 0)">
+    <path d="M0 0 C-12 4 -20 16 -16 26 C-8 18 -4 10 0 0 Z" class="pichwai-line"/>
+    <path d="M0 0 C-4 12 -16 20 -26 16 C-18 8 -10 4 0 0 Z" class="pichwai-line"/>
+    <circle cx="-20" cy="20" r="2" class="pichwai-dot"/>
+  </g>
+
+  <!-- Bottom Left -->
+  <g transform="translate(0, 160)">
+    <path d="M0 0 C12 -4 20 -16 16 -26 C8 -18 4 -10 0 0 Z" class="pichwai-line"/>
+    <path d="M0 0 C4 -12 16 -20 26 -16 C18 -8 10 -4 0 0 Z" class="pichwai-line"/>
+    <circle cx="20" cy="-20" r="2" class="pichwai-dot"/>
+  </g>
+
+  <!-- Bottom Right -->
+  <g transform="translate(160, 160)">
+    <path d="M0 0 C-12 -4 -20 -16 -16 -26 C-8 -18 -4 -10 0 0 Z" class="pichwai-line"/>
+    <path d="M0 0 C-4 -12 -16 -20 -26 -16 C-18 -8 -10 -4 0 0 Z" class="pichwai-line"/>
+    <circle cx="-20" cy="-20" r="2" class="pichwai-dot"/>
+  </g>
+
+  <!-- Delicate Mughal Lattice / Jaal Diamond Framing -->
+  <path d="M80 8 L152 80 L80 152 L8 80 Z" stroke="#8C532B" stroke-width="0.8" stroke-dasharray="2 4" fill="none" opacity="0.6"/>
+</svg>

@@ -1,0 +1,70 @@
+/* variables.css — ROYAL CHAMPAGNE & BURGUNDY ROSE PALACE ROMANCE THEME */
+@import url('https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cinzel+Decorative:wght@700&family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap');
+
+:root {
+  /* ===== TRADITIONAL BEIGE & BROWN WEDDING PALETTE ===== */
+  --color-bg: #F4E9DC;                   /* Warm Beige Background */
+  --color-bg-alt: #E8D7C4;               /* Soft Sand / Linen */
+  --color-card-bg: rgba(255, 249, 242, 0.94);
+  --color-primary: #3B2A20;              /* Deep Traditional Brown */
+  
+  /* Warm Heritage Brown / Terracotta */
+  --color-wedding-red: #7A4636;          /* Rustic Wedding Brown */
+  --color-wine-deep: #4D2C1E;            /* Deep Brown */
+  --color-wine-light: #A15A3E;           /* Warm Terracotta */
+
+  /* Antique Metallic Gold Foil */
+  --color-gold-line: #B98A4D;            /* Antique Gold */
+  --color-gold-light: #D8B77A;           /* Soft Gold */
+  --color-gold-dark: #7F5A2A;            /* Deep Burnished Gold */
+  --gold-foil-grad: linear-gradient(135deg, #F5E5C4 0%, #C9A66B 45%, #8C6130 75%, #E7C988 100%);
+  --gold-glow: 0 0 20px rgba(185, 138, 77, 0.28);
+
+  /* Earthy neutrals for a classic traditional palette */
+  --color-rose-blush: #C89B82;           /* Dusty Rose Beige */
+  --color-rose-light: #F7EFE8;           /* Soft Rose Beige */
+  --color-rose-gold: #D2A37A;            /* Warm Rose Gold */
+  
+  /* Traditional green accents */
+  --color-emerald-deep: #2E4A3A;         /* Olive Green */
+  --color-emerald-soft: #5B775F;
+
+  --color-warm-brown: #624D41;           /* Rich Brown Taupe */
+  --color-text: #3B2A20;
+  --color-text-muted: rgba(59, 42, 32, 0.7);
+  --color-white: #FFFFFF;
+
+  /* ===== TEXTURES ===== */
+  --bg-texture-paper: url('../assets/images/paper texture bg.webp');
+  --bg-texture-damask: url('../assets/images/damask-bg.webp');
+
+  /* ===== FONTS ===== */
+  --font-script: 'Alex Brush', 'Great Vibes', cursive;
+  --font-royal: 'Cinzel Decorative', serif;
+  --font-accent: 'Cinzel', serif;
+  --font-heading: 'Playfair Display', Georgia, serif;
+  --font-body: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Montserrat', sans-serif;
+
+  /* ===== FONT SIZES (Fluid scale across all screen sizes) ===== */
+  --fs-script-hero: clamp(2.8rem, 8vw, 5.5rem);
+  --fs-h1: clamp(1.8rem, 4vw, 3.2rem);
+  --fs-h2: clamp(1.4rem, 3vw, 2.2rem);
+  --fs-h3: clamp(1.1rem, 2vw, 1.5rem);
+  --fs-body: clamp(0.95rem, 1.4vw, 1.2rem);
+
+  /* ===== LAYOUT & BORDERS ===== */
+  --max-width-content: 860px;
+  --max-width-wide: 1120px;
+  --section-padding-x: clamp(1rem, 4vw, 2.5rem);
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-full: 999px;
+  --border-gold-subtle: 1px solid rgba(197, 160, 89, 0.45);
+  
+  /* ===== SHADOWS ===== */
+  --shadow-soft: 0 10px 30px rgba(56, 15, 25, 0.08);
+  --shadow-card: 0 16px 40px rgba(56, 15, 25, 0.10);
+}
+
+

@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Shristhi &amp; Ishan | Royal Wedding Invitation</title>
+  <meta name="description"
+    content="Together with their families, Shristhi &amp; Ishan joyfully invite you to celebrate their royal wedding celebration on July 13, 2027.">
+
+  <!-- Anti-Scraping, Anti-Indexing & Anti-Archiving Directives -->
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex, notranslate">
+  <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+  <meta name="bingbot" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+  <meta name="referrer" content="no-referrer">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Shristhi &amp; Ishan | Royal Wedding Invitation">
+  <meta property="og:description" content="Joyfully invite you to celebrate their royal union.">
+  <meta property="og:image" content="assets/images/invite-card.jpg">
+
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body>
+
+  <!-- Royal Gilded Reading Progress Bar -->
+  <div id="scroll-progress" class="scroll-progress-bar" aria-hidden="true"></div>
+
+  <!-- ==========================================================================
+       1. MINIMALIST OPENING SCREEN WITH VIDEO (RESPONSIVE FOR ALL DISPLAYS)
+       ========================================================================== -->
+  <div id="video-gate-screen" class="video-gate-screen" role="dialog" aria-modal="true" aria-label="Wedding Video Gate">
+
+    <!-- Ambient Royal Palace Backdrop for Wide Displays (Eliminates Black Bars) -->
+    <div class="gate-ambient-bg" aria-hidden="true"></div>
+    <div class="gate-ambient-overlay" aria-hidden="true"></div>
+    <img src="assets/images/royal-garland-bell.webp" alt="" class="gate-side-decor gate-side-left" aria-hidden="true">
+    <img src="assets/images/royal-garland-bell.webp" alt="" class="gate-side-decor gate-side-right" aria-hidden="true">
+
+    <!-- Responsive 9:16 Video Frame -->
+    <div class="video-gate-container">
+      <video id="gate-video" class="gate-video-el" playsinline preload="auto" poster="assets/images/royal-door.jpg">
+        <source src="assets/video/wedding-invite.mp4" type="video/mp4">
+        Your browser does not support HTML5 video.
+      </video>
+
+      <!-- Single Minimalist Tab Button Overlay (Zero Clutter on Wooden Door) -->
+      <div class="gate-minimal-overlay" id="gate-prompt-overlay">
+        <button type="button" class="minimal-tap-button" id="gate-open-btn" aria-label="Open Invitation">
+          <span class="minimal-play-icon">▶</span>
+          <span class="minimal-btn-text">Open Invitation</span>
+        </button>
+      </div>
+
+      <!-- Discreet Corner Skip Button (Visible during playback) -->
+      <button type="button" class="gate-corner-skip" id="gate-skip-btn" title="Skip to Wedding Details"
+        aria-label="Skip to details">
+        Skip &rarr;
+      </button>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       MAIN CONTENT WRAPPER
+       ========================================================================== -->
+  <main id="app" class="site-main">
+
+    <!-- Royal Palace Jaali & Jharokha Watermark Background (Fills blank space with authentic royal marble lattice) -->
+    <div class="palace-jaali-backdrop" aria-hidden="true"></div>
+
+    <!-- Royal Palace Architectural Side Flanks (Desktop Widescreen) -->
+    <aside class="desktop-palace-flank flank-left" aria-hidden="true">
+      <div class="flank-jharokha-lattice"></div>
+      <img src="assets/images/royal-garland-bell.webp" alt="" class="flank-garland">
+      <div class="flank-peacock flank-peacock-left">
+        <img src="assets/icons/royal-peacock.svg" alt="" class="flank-peacock-img">
+      </div>
+      <img src="assets/images/marigold_corner_bottom_left.png" alt="" class="flank-marigold-corner">
+    </aside>
+    <aside class="desktop-palace-flank flank-right" aria-hidden="true">
+      <div class="flank-jharokha-lattice"></div>
+      <img src="assets/images/royal-garland-bell.webp" alt="" class="flank-garland">
+      <div class="flank-peacock flank-peacock-right">
+        <img src="assets/icons/royal-peacock.svg" alt="" class="flank-peacock-img">
+      </div>
+      <img src="assets/images/marigold_corner_bottom_right.png" alt="" class="flank-marigold-corner">
+    </aside>
+
+    <!-- ==========================================
+         HERO SECTION
+         ========================================== -->
+    <section id="hero" class="hero-section">
+      <!-- Top Garlands -->
+      <img src="assets/images/garland.webp" alt="" class="hero-decor decor-garland-left" aria-hidden="true">
+      <img src="assets/images/garland.webp" alt="" class="hero-decor decor-garland-right" aria-hidden="true">
+
+      <!-- Arched Couple Portrait -->
+      <div class="hero-illustration-wrapper">
+        <img src="assets/images/couple-gazebo.jpg" alt="Shristhi &amp; Ishan Royal Couple Portrait"
+          class="hero-illustration">
+      </div>
+
+      <!-- Text Content -->
+      <div class="hero-content container">
+        <div class="hero-floral-sprig hero-floral-sprig-top" aria-hidden="true">✿ ✿ ✿</div>
+
+        <p class="hero-tagline tagline-top" id="hero-tagline-top">TOGETHER WITH THEIR FAMILIES</p>
+
+        <!-- Facing Royal Peacocks (Mayura) Flanking Shristhi & Ishan -->
+        <div class="hero-names-frame">
+          <div class="hero-peacock peacock-left" aria-hidden="true">
+            <img src="assets/icons/royal-peacock.svg" alt="Auspicious Royal Peacock" class="peacock-svg-img">
+          </div>
+
+          <h1 class="hero-names">
+            <span class="name-part name-bride shimmer-gold-text">Shristhi</span>
+            <span class="name-and">and</span>
+            <span class="name-part name-groom shimmer-gold-text">Ishan</span>
+          </h1>
+
+          <div class="hero-peacock peacock-right" aria-hidden="true">
+            <img src="assets/icons/royal-peacock.svg" alt="Auspicious Royal Peacock" class="peacock-svg-img">
+          </div>
+        </div>
+
+        <div class="hero-details-badges" aria-label="Wedding details">
+          <span class="hero-detail-pill">13 JULY 2027</span>
+          <span class="hero-detail-pill">BENGALURU, INDIA</span>
+        </div>
+
+        <div class="hero-floral-sprig hero-floral-sprig-bottom" aria-hidden="true">✿ ✿ ✿</div>
+      </div>
+
+      <!-- Mid-Side Floating Floral Sprigs -->
+      <img src="assets/images/sprig.webp" alt="" class="hero-decor decor-sprig-mid-left" aria-hidden="true">
+      <img src="assets/images/sprig.webp" alt="" class="hero-decor decor-sprig-mid-right" aria-hidden="true">
+
+      <!-- Bottom Royal Floral Corner Framing -->
+      <img src="assets/images/marigold_corner_bottom_left.png" alt="" class="hero-decor decor-leaf-left"
+        aria-hidden="true">
+      <img src="assets/images/marigold_corner_bottom_right.png" alt="" class="hero-decor decor-leaf-right"
+        aria-hidden="true">
+    </section>
+
+    <!-- ==========================================
+         AUSPICIOUS INVOCATION & MANGLIK SHLOKA
+         ========================================== -->
+    <section id="shloka-section" class="shloka-section">
+      <!-- Side Decorative Sprigs -->
+      <img src="assets/images/sprig.webp" alt="" class="section-decor-sprig sprig-left" aria-hidden="true">
+      <img src="assets/images/sprig.webp" alt="" class="section-decor-sprig sprig-right" aria-hidden="true">
+
+      <div class="container shloka-container">
+        <div class="shloka-card">
+          <!-- Auspicious Diyas with Flickering Flames -->
+          <div class="card-diya diya-tl" aria-hidden="true">
+            <img src="assets/icons/diya.svg" alt="" class="diya-lamp-img">
+          </div>
+          <div class="card-diya diya-tr" aria-hidden="true">
+            <img src="assets/icons/diya.svg" alt="" class="diya-lamp-img">
+          </div>
+
+          <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-tl"
+            aria-hidden="true">
+          <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-tr"
+            aria-hidden="true">
+          <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-bl"
+            aria-hidden="true">
+          <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-br"
+            aria-hidden="true">
+
+          <div class="shloka-emblem-wrap">
+            <img src="assets/images/ganesha-emblem.jpg" alt="Shree Ganeshaya Namaha" class="shloka-ganesha-img">
+          </div>
+
+          <!-- Sacred Manglik Kalash Motif -->
+          <div class="shloka-kalash-wrap" aria-hidden="true">
+            <img src="assets/icons/kalash.svg" alt="Sacred Kalash" class="sacred-kalash-img">
+          </div>
+
+          <p class="shloka-invocation shimmer-gold-text">|| श्री गणेशाय नमः ||</p>
+          <h2 class="shloka-sanskrit">
+            वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ ।<br>
+            निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥
+          </h2>
+          <div class="shloka-divider">
+            <img src="assets/images/floral divider.webp" alt="" class="floral-divider-img" aria-hidden="true">
+          </div>
+          <p class="shloka-meaning">
+            "With the divine blessings of Lord Ganesha, the remover of all obstacles and harbinger of eternal bliss, we
+            joyfully begin the sacred celebration of our royal union."
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SCRATCH TO REVEAL DATE SECTION
+         ========================================== -->
+    <section id="scratch-section" class="scratch-section">
+      <!-- Side Decorative Sprigs -->
+      <img src="assets/images/sprig.webp" alt="" class="section-decor-sprig sprig-left" aria-hidden="true">
+      <img src="assets/images/sprig.webp" alt="" class="section-decor-sprig sprig-right" aria-hidden="true">
+
+      <div class="container scratch-container">
+        <div class="scratch-card" id="scratch-card">
+          <!-- Card Corner Border Ornaments -->
+          <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-tl"
+            aria-hidden="true">
+          <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-tr"
+            aria-hidden="true">
+          <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-bl"
+            aria-hidden="true">
+          <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-br"
+            aria-hidden="true">
+
+          <!-- Card Header -->
+          <div class="scratch-header">
+            <span class="scratch-decor-icon">🌿</span>
+            <h2 class="scratch-title">SCRATCH TO REVEAL</h2>
+            <span class="scratch-decor-icon flip">🌿</span>
+          </div>
+
+          <!-- Scratch Canvas Interactive Stage -->
+          <div class="scratch-stage" id="scratch-stage">
+            <!-- Hidden Date Underneath -->
+            <div class="scratch-date-underlay">
+              <div class="scratch-date-content">
+                <span class="scratch-date-kicker">✦ SAVE OUR DATE ✦</span>
+                <span class="scratch-revealed-date" id="scratch-date-text">13.07.2027</span>
+                <span class="scratch-date-sub">JULY 13, 2027 &bull; BENGALURU</span>
+              </div>
+            </div>
+
+            <!-- Canvas Scratch Overlay -->
+            <canvas id="scratch-canvas" class="scratch-canvas"></canvas>
+          </div>
+
+          <!-- Card Footer -->
+          <div class="scratch-footer">
+            <p class="scratch-subtitle">WEDDING DATE</p>
+          </div>
+
+          <!-- Gold Wax Seal with Heart -->
+          <div class="wax-seal" id="wax-seal" title="Sealed with love">
+            <svg class="wax-seal-heart" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         COUNTDOWN SECTION
+         ========================================== -->
+    <section id="countdown-section" class="countdown-section">
+      <!-- Side Decorative Sprigs & Marigold Bouquets -->
+      <img src="assets/images/sprig.webp" alt="" class="section-decor-sprig sprig-left" aria-hidden="true">
+      <img src="assets/images/sprig.webp" alt="" class="section-decor-sprig sprig-right" aria-hidden="true">
+      <img src="assets/images/marigold_corner_bottom_left.png" alt="" class="countdown-side-leaf leaf-left"
+        aria-hidden="true">
+      <img src="assets/images/marigold_corner_bottom_right.png" alt="" class="countdown-side-leaf leaf-right"
+        aria-hidden="true">
+
+      <!-- Traditional Marigold & Mango Leaf Toran -->
+      <div class="floral-toran-festoon" aria-hidden="true">
+        <img src="assets/icons/floral-toran.svg" alt="" class="floral-toran-svg-img">
+      </div>
+
+      <div class="container countdown-container">
+        <!-- Section Header -->
+        <div class="countdown-header">
+          <h2 class="countdown-heading shimmer-gold-text">COUNTDOWN TO OUR BIG DAY</h2>
+          <div class="countdown-divider">
+            <img src="assets/images/floral divider.webp" alt="" class="countdown-floral-divider" aria-hidden="true">
+          </div>
+        </div>
+
+        <!-- 4 Countdown Boxes Grid -->
+        <div class="countdown-grid" id="countdown-grid">
+          <!-- Days Box -->
+          <div class="countdown-card">
+            <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-tl"
+              aria-hidden="true">
+            <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-tr"
+              aria-hidden="true">
+            <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-bl"
+              aria-hidden="true">
+            <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-br"
+              aria-hidden="true">
+            <span class="countdown-number" id="countdown-days">00</span>
+            <span class="countdown-label">DAYS</span>
+          </div>
+
+          <!-- Hours Box -->
+          <div class="countdown-card">
+            <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-tl"
+              aria-hidden="true">
+            <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-tr"
+              aria-hidden="true">
+            <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-bl"
+              aria-hidden="true">
+            <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-br"
+              aria-hidden="true">
+            <span class="countdown-number" id="countdown-hours">00</span>
+            <span class="countdown-label">HOURS</span>
+          </div>
+
+          <!-- Minutes Box -->
+          <div class="countdown-card">
+            <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-tl"
+              aria-hidden="true">
+            <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-tr"
+              aria-hidden="true">
+            <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-bl"
+              aria-hidden="true">
+            <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-br"
+              aria-hidden="true">
+            <span class="countdown-number" id="countdown-minutes">00</span>
+            <span class="countdown-label">MINUTES</span>
+          </div>
+
+          <!-- Seconds Box -->
+          <div class="countdown-card">
+            <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-tl"
+              aria-hidden="true">
+            <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-tr"
+              aria-hidden="true">
+            <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-bl"
+              aria-hidden="true">
+            <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-br"
+              aria-hidden="true">
+            <span class="countdown-number" id="countdown-seconds">00</span>
+            <span class="countdown-label">SECONDS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         OUR EVENTS SECTION
+         ========================================== -->
+    <section id="events-section" class="events-section">
+      <!-- Events Side Decorations -->
+      <img src="assets/images/sprig.webp" alt="" class="events-decor-sprig sprig-left" aria-hidden="true">
+      <img src="assets/images/sprig.webp" alt="" class="events-decor-sprig sprig-right" aria-hidden="true">
+      <img src="assets/images/marigold_corner_bottom_left.png" alt="" class="events-decor-leaf leaf-left"
+        aria-hidden="true">
+      <img src="assets/images/marigold_corner_bottom_right.png" alt="" class="events-decor-leaf leaf-right"
+        aria-hidden="true">
+
+      <!-- Traditional Marigold & Mango Leaf Toran -->
+      <div class="floral-toran-festoon" aria-hidden="true">
+        <img src="assets/icons/floral-toran.svg" alt="" class="floral-toran-svg-img">
+      </div>
+
+      <div class="container events-container">
+        <!-- Section Header Flanked by Royal Elephants -->
+        <div class="section-title-wrapper">
+          <div class="section-title-flanked">
+            <img src="assets/icons/royal-elephant.svg" alt="" class="header-motif-elephant elephant-left"
+              aria-hidden="true">
+            <h2 class="section-title shimmer-gold-text">OUR EVENTS</h2>
+            <img src="assets/icons/royal-elephant.svg" alt="" class="header-motif-elephant elephant-right"
+              aria-hidden="true">
+          </div>
+          <div class="section-divider">
+            <img src="assets/images/floral divider.webp" alt="" class="floral-divider-img" aria-hidden="true">
+          </div>
+        </div>
+
+        <!-- Events Grid (Each with Timing, Venue & Attire Inspiration) -->
+        <div class="events-grid" id="events-grid">
+          <!-- 1. Haldi & Mehendi -->
+          <div class="event-card" id="card-haldi">
+            <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-tl"
+              aria-hidden="true">
+            <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-tr"
+              aria-hidden="true">
+            <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-bl"
+              aria-hidden="true">
+            <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-br"
+              aria-hidden="true">
+
+            <div class="event-icon-box">
+              <img src="assets/images/event_haldi.jpg" alt="Haldi &amp; Mehendi" class="event-icon-img">
+            </div>
+            <h3 class="event-name">HALDI &amp; MEHENDI</h3>
+            <p class="event-date">Friday, 11 July 2027</p>
+            <p class="event-time">10:00 AM Onwards</p>
+
+            <div class="event-badge-row">
+              <span class="event-venue-tag">📍 The Amber Courtyard</span>
+            </div>
+
+            <!-- Integrated Dress Code & Swatches -->
+            <div class="event-dresscode-box">
+              <span class="dresscode-label">👗 ATTIRE &amp; DRESS CODE</span>
+              <div class="dresscode-swatches">
+                <span class="swatch" style="background:#F6CF46;" title="Sunlit Marigold"></span>
+                <span class="swatch" style="background:#E29627;" title="Mustard Yellow"></span>
+                <span class="swatch" style="background:#FAF0D6;" title="Ivory Cream"></span>
+              </div>
+              <p class="dresscode-vibe">Shades of Sunshine, Mustard &amp; Marigold</p>
+              <p class="dresscode-tip">Comfortable festive kurtas, floral lehengas, and cheerful sunny yellows.</p>
+            </div>
+
+            <div class="event-mini-divider">
+              <img src="assets/images/floral divider.webp" alt="" class="event-divider-img" aria-hidden="true">
+            </div>
+          </div>
+
+          <!-- 2. Sangeet Night -->
+          <div class="event-card" id="card-sangeet">
+            <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-tl"
+              aria-hidden="true">
+            <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-tr"
+              aria-hidden="true">
+            <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-bl"
+              aria-hidden="true">
+            <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-br"
+              aria-hidden="true">
+
+            <div class="event-icon-box">
+              <img src="assets/images/event_sangeet.jpg" alt="Sangeet Night" class="event-icon-img">
+            </div>
+            <h3 class="event-name">SANGEET NIGHT</h3>
+            <p class="event-date">Saturday, 12 July 2027</p>
+            <p class="event-time">07:00 PM Onwards</p>
+
+            <div class="event-badge-row">
+              <span class="event-venue-tag">📍 The Grand Chandra Ballroom</span>
+            </div>
+
+            <!-- Integrated Dress Code & Swatches -->
+            <div class="event-dresscode-box">
+              <span class="dresscode-label">👗 ATTIRE &amp; DRESS CODE</span>
+              <div class="dresscode-swatches">
+                <span class="swatch" style="background:#164B3B;" title="Peacock Emerald"></span>
+                <span class="swatch" style="background:#1C2951;" title="Midnight Blue"></span>
+                <span class="swatch" style="background:#D8A84E;" title="Shimmer Gold"></span>
+              </div>
+              <p class="dresscode-vibe">Indo-Western Glitz, Emerald &amp; Metallic Glam</p>
+              <p class="dresscode-tip">Sequined gowns, embellished bandhgalas, and shoes ready for dancing!</p>
+            </div>
+
+            <div class="event-mini-divider">
+              <img src="assets/images/floral divider.webp" alt="" class="event-divider-img" aria-hidden="true">
+            </div>
+          </div>
+
+          <!-- 3. The Wedding Ceremony -->
+          <div class="event-card highlight-card" id="card-wedding">
+            <!-- Auspicious Mandap Diyas -->
+            <div class="card-diya diya-mandap-tl" aria-hidden="true">
+              <img src="assets/icons/diya.svg" alt="" class="diya-lamp-img">
+            </div>
+            <div class="card-diya diya-mandap-tr" aria-hidden="true">
+              <img src="assets/icons/diya.svg" alt="" class="diya-lamp-img">
+            </div>
+
+            <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-tl"
+              aria-hidden="true">
+            <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-tr"
+              aria-hidden="true">
+            <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-bl"
+              aria-hidden="true">
+            <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-br"
+              aria-hidden="true">
+
+            <!-- Mandap Toran Floral Arch Accent -->
+            <div class="mandap-toran-accent" aria-hidden="true">
+              <img src="assets/icons/floral-toran.svg" alt="" class="mandap-toran-img">
+            </div>
+
+            <div class="event-icon-box">
+              <img src="assets/images/event_wedding.jpg" alt="The Wedding Ceremony" class="event-icon-img">
+            </div>
+            <h3 class="event-name">THE WEDDING CEREMONY</h3>
+            <p class="event-date">Sunday, 13 July 2027</p>
+            <p class="event-time">07:30 PM (Pheras: 08:30 PM)</p>
+
+            <div class="event-badge-row">
+              <span class="event-venue-tag">📍 The Royal Mandap</span>
+            </div>
+
+            <!-- Integrated Dress Code & Swatches -->
+            <div class="event-dresscode-box">
+              <span class="dresscode-label">👗 ATTIRE &amp; DRESS CODE</span>
+              <div class="dresscode-swatches">
+                <span class="swatch" style="background:#581625;" title="Velvet Burgundy"></span>
+                <span class="swatch" style="background:#9B253B;" title="Regal Crimson"></span>
+                <span class="swatch" style="background:#C5A059;" title="Antique Gold"></span>
+              </div>
+              <p class="dresscode-vibe">Regal Velvet Wine, Crimson &amp; Heritage Gold</p>
+              <p class="dresscode-tip">Grand traditional sherwanis, Banarasi sarees, and royal wedding lehengas.</p>
+            </div>
+
+            <div class="event-mini-divider">
+              <img src="assets/images/floral divider.webp" alt="" class="event-divider-img" aria-hidden="true">
+            </div>
+          </div>
+
+          <!-- 4. Royal Reception -->
+          <div class="event-card" id="card-reception">
+            <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-tl"
+              aria-hidden="true">
+            <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-tr"
+              aria-hidden="true">
+            <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-bl"
+              aria-hidden="true">
+            <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-br"
+              aria-hidden="true">
+
+            <div class="event-icon-box">
+              <img src="assets/images/event_reception.jpg" alt="Royal Reception" class="event-icon-img">
+            </div>
+            <h3 class="event-name">ROYAL RECEPTION</h3>
+            <p class="event-date">Monday, 14 July 2027</p>
+            <p class="event-time">07:30 PM Onwards</p>
+
+            <div class="event-badge-row">
+              <span class="event-venue-tag">📍 The Palace Gardens</span>
+            </div>
+
+            <!-- Integrated Dress Code & Swatches -->
+            <div class="event-dresscode-box">
+              <span class="dresscode-label">👗 ATTIRE &amp; DRESS CODE</span>
+              <div class="dresscode-swatches">
+                <span class="swatch" style="background:#2C1B20;" title="Deep Royal Ink"></span>
+                <span class="swatch" style="background:#D89EA4;" title="Dusty Rose"></span>
+                <span class="swatch" style="background:#F6E9D5;" title="Pearl Champagne"></span>
+              </div>
+              <p class="dresscode-vibe">Black-Tie Elegance, Champagne &amp; Pastel Silks</p>
+              <p class="dresscode-tip">Bespoke evening suits, designer bandhgalas, and contemporary gowns.</p>
+            </div>
+
+            <div class="event-mini-divider">
+              <img src="assets/images/floral divider.webp" alt="" class="event-divider-img" aria-hidden="true">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         LOCATION SECTION
+         ========================================== -->
+    <section id="location-section" class="location-section">
+      <!-- Location Side Decorative Sprigs -->
+      <img src="assets/images/sprig.webp" alt="" class="section-decor-sprig sprig-left" aria-hidden="true">
+      <img src="assets/images/sprig.webp" alt="" class="section-decor-sprig sprig-right" aria-hidden="true">
+
+      <div class="container location-container">
+        <!-- Section Header -->
+        <div class="section-title-wrapper">
+          <h2 class="section-title">LOCATION</h2>
+          <div class="section-divider">
+            <img src="assets/images/floral divider.webp" alt="" class="floral-divider-img" aria-hidden="true">
+          </div>
+        </div>
+
+        <!-- Location Content Layout -->
+        <div class="location-layout">
+          <!-- Illustrated Watercolor Map Card -->
+          <a href="https://maps.google.com/?q=123+Anywhere+St,+Any+City" target="_blank" rel="noopener noreferrer"
+            class="location-map-card" id="location-map-link" title="Open in Google Maps">
+            <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-tl"
+              aria-hidden="true">
+            <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-tr"
+              aria-hidden="true">
+            <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-bl"
+              aria-hidden="true">
+            <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-br"
+              aria-hidden="true">
+
+            <div class="map-inner-frame">
+              <img src="assets/icons/map.svg" alt="Palace Map" class="map-illustration-img">
+              <div class="map-overlay-badge">
+                <span>📍 View on Google Maps</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Venue Name, Address & Quote -->
+          <div class="location-info">
+            <h3 class="venue-name" id="venue-name">THE HERITAGE PALACE MANDAP</h3>
+            <p class="venue-address" id="venue-address">123 Anywhere Street, Any City, ST 12345</p>
+
+            <div class="venue-inline-divider">
+              <span class="divider-line"></span>
+              <span class="divider-diamond">✦</span>
+              <span class="divider-line"></span>
+            </div>
+
+            <p class="venue-quote" id="venue-quote">
+              A timeless royal journey begins...<br>
+              beside tranquil palace gardens,<br>
+              surrounded by love, laughter and sacred vows.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         CAPTURED MOMENTS (GALLERY SECTION)
+         ========================================== -->
+    <section id="gallery-section" class="gallery-section">
+      <!-- Gallery Side Decorative Sprigs -->
+      <img src="assets/images/sprig.webp" alt="" class="gallery-sprig sprig-left" aria-hidden="true">
+      <img src="assets/images/sprig.webp" alt="" class="gallery-sprig sprig-right" aria-hidden="true">
+
+      <div class="container gallery-container">
+        <!-- Section Header Flanked by Royal Peacocks -->
+        <div class="section-title-wrapper">
+          <div class="section-title-flanked">
+            <img src="assets/icons/royal-peacock.svg" alt="" class="header-motif-peacock peacock-left"
+              aria-hidden="true">
+            <h2 class="section-title shimmer-gold-text">CAPTURED MOMENTS</h2>
+            <img src="assets/icons/royal-peacock.svg" alt="" class="header-motif-peacock peacock-right"
+              aria-hidden="true">
+          </div>
+          <div class="section-divider">
+            <img src="assets/images/floral divider.webp" alt="" class="floral-divider-img" aria-hidden="true">
+          </div>
+        </div>
+
+        <!-- Gallery Grid (Royal Jharokha Palace Arches) -->
+        <div class="gallery-grid" id="gallery-grid">
+          <div class="gallery-card">
+            <div class="gallery-card-deckle">
+              <div class="gallery-arch-crest" aria-hidden="true">✦ ❖ ✦</div>
+              <div class="gallery-img-wrapper">
+                <img src="assets/gallery/1.jpg" alt="Pre-Wedding Grandeur" class="gallery-img" loading="lazy">
+                <div class="gallery-zoom-overlay"><span>🔍</span></div>
+              </div>
+              <div class="gallery-card-caption">
+                <span class="gallery-caption-title">The Palace Courtyard</span>
+                <span class="gallery-caption-subtitle">Pre-Wedding Grandeur</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-card">
+            <div class="gallery-card-deckle">
+              <div class="gallery-arch-crest" aria-hidden="true">✦ ❖ ✦</div>
+              <div class="gallery-img-wrapper">
+                <img src="assets/gallery/2.jpg" alt="Haldi &amp; Mehendi Joy" class="gallery-img" loading="lazy">
+                <div class="gallery-zoom-overlay"><span>🔍</span></div>
+              </div>
+              <div class="gallery-card-caption">
+                <span class="gallery-caption-title">Haldi &amp; Mehendi</span>
+                <span class="gallery-caption-subtitle">Golden Celebrations</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-card">
+            <div class="gallery-card-deckle">
+              <div class="gallery-arch-crest" aria-hidden="true">✦ ❖ ✦</div>
+              <div class="gallery-img-wrapper">
+                <img src="assets/gallery/3.jpg" alt="Sangeet Night Dance" class="gallery-img" loading="lazy">
+                <div class="gallery-zoom-overlay"><span>🔍</span></div>
+              </div>
+              <div class="gallery-card-caption">
+                <span class="gallery-caption-title">Sangeet Night</span>
+                <span class="gallery-caption-subtitle">Rhythm &amp; Romance</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-card">
+            <div class="gallery-card-deckle">
+              <div class="gallery-arch-crest" aria-hidden="true">✦ ❖ ✦</div>
+              <div class="gallery-img-wrapper">
+                <img src="assets/gallery/4.jpg" alt="The Sacred Vows" class="gallery-img" loading="lazy">
+                <div class="gallery-zoom-overlay"><span>🔍</span></div>
+              </div>
+              <div class="gallery-card-caption">
+                <span class="gallery-caption-title">The Sacred Vows</span>
+                <span class="gallery-caption-subtitle">Royal Mandap Ceremony</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-card">
+            <div class="gallery-card-deckle">
+              <div class="gallery-arch-crest" aria-hidden="true">✦ ❖ ✦</div>
+              <div class="gallery-img-wrapper">
+                <img src="assets/gallery/5.jpg" alt="Eternal Journey" class="gallery-img" loading="lazy">
+                <div class="gallery-zoom-overlay"><span>🔍</span></div>
+              </div>
+              <div class="gallery-card-caption">
+                <span class="gallery-caption-title">Eternal Journey</span>
+                <span class="gallery-caption-subtitle">Shristhi &amp; Ishan</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         BLESSINGS & SHAGUN SECTION
+         ========================================== -->
+    <section id="shagun-section" class="shagun-section">
+      <!-- Shagun Side Decorative Sprigs -->
+      <img src="assets/images/sprig.webp" alt="" class="section-decor-sprig sprig-left" aria-hidden="true">
+      <img src="assets/images/sprig.webp" alt="" class="section-decor-sprig sprig-right" aria-hidden="true">
+
+      <div class="container shagun-container">
+        <div class="section-title-wrapper">
+          <h2 class="section-title">BLESSINGS &amp; SHAGUN</h2>
+          <div class="section-divider">
+            <img src="assets/images/floral divider.webp" alt="" class="floral-divider-img" aria-hidden="true">
+          </div>
+        </div>
+
+        <div class="shagun-card">
+          <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-tl"
+            aria-hidden="true">
+          <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-tr"
+            aria-hidden="true">
+          <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-bl"
+            aria-hidden="true">
+          <img src="assets/images/border corner.webp" alt="" class="card-corner-border corner-border-br"
+            aria-hidden="true">
+
+          <p class="shagun-note">
+            Your warm presence, prayers, and blessings are the greatest gift to us as we begin our new life together.
+          </p>
+
+          <button type="button" class="shagun-toggle-btn" id="shagun-toggle-btn">
+            <span>✦ BLESS THE COUPLE (SHAGUN) ✦</span>
+          </button>
+
+          <div class="shagun-qr-wrapper" id="shagun-qr-wrapper" style="display:none;">
+            <p class="shagun-upi-text">UPI ID: <strong>shristhi.ishan.wedding@upi</strong></p>
+            <p class="shagun-subtext">With heartfelt gratitude and love from the Sharma &amp; Verma families.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         RSVP SECTION
+         ========================================== -->
+    <section id="rsvp-section" class="rsvp-section">
+      <!-- RSVP Side Decorations -->
+      <img src="assets/images/sprig.webp" alt="" class="rsvp-sprig sprig-left" aria-hidden="true">
+      <img src="assets/images/sprig.webp" alt="" class="rsvp-sprig sprig-right" aria-hidden="true">
+      <img src="assets/images/marigold_corner_bottom_left.png" alt="" class="rsvp-banana-leaf leaf-bottom-left"
+        aria-hidden="true">
+      <img src="assets/images/marigold_corner_bottom_right.png" alt="" class="rsvp-banana-leaf leaf-bottom-right"
+        aria-hidden="true">
+
+      <!-- Traditional Marigold & Mango Leaf Toran -->
+      <div class="floral-toran-festoon" aria-hidden="true">
+        <img src="assets/icons/floral-toran.svg" alt="" class="floral-toran-svg-img">
+      </div>
+
+      <div class="container rsvp-container">
+        <!-- RSVP Header -->
+        <div class="section-title-wrapper">
+          <h2 class="section-title shimmer-gold-text">KINDLY RSVP</h2>
+          <div class="section-divider">
+            <img src="assets/images/floral divider.webp" alt="" class="floral-divider-img" aria-hidden="true">
+          </div>
+        </div>
+
+        <p
+          style="text-align:center; font-family: var(--font-heading); color: var(--color-warm-brown); font-size: 1.1rem; margin-bottom: 1.5rem;">
+          We kindly request your gracious presence to bless our union.
+        </p>
+
+        <!-- RSVP Form -->
+        <form class="rsvp-form" id="rsvp-form">
+          <div class="form-row">
+            <!-- Your Name Input -->
+            <div class="input-with-icon">
+              <svg class="form-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+              <input type="text" id="guest-name" name="name" class="form-input" placeholder="Your Name" required>
+            </div>
+
+            <!-- Number of Guests Select -->
+            <div class="input-with-icon select-wrapper">
+              <svg class="form-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M17 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M7 21v-2a4 4 0 0 1 3-3.87"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <circle cx="15" cy="7" r="4"></circle>
+              </svg>
+              <select id="guest-count" name="guests" class="form-input form-select" required>
+                <option value="" disabled selected>Number of Guests</option>
+                <option value="1">1 Guest</option>
+                <option value="2">2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="5+">5+ Guests (Family)</option>
+              </select>
+              <span class="select-arrow">⌄</span>
+            </div>
+
+            <!-- Message Field -->
+            <div class="input-with-icon textarea-wrapper">
+              <svg class="form-icon icon-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <textarea id="guest-message" name="message" class="form-input form-textarea"
+                placeholder="Message for the Couple (Optional)" rows="3"></textarea>
+            </div>
+          </div>
+
+          <!-- Submit Buttons Row -->
+          <div class="form-actions-row">
+            <button type="submit" class="rsvp-submit-btn" id="rsvp-submit-btn">
+              <span>SUBMIT RSVP</span>
+            </button>
+            <button type="button" class="rsvp-whatsapp-btn" id="rsvp-whatsapp-btn">
+              <span>RSVP VIA WHATSAPP 💬</span>
+            </button>
+          </div>
+
+          <!-- Feedback message -->
+          <div class="rsvp-feedback" id="rsvp-feedback" aria-live="polite"></div>
+        </form>
+
+        <!-- Invite Your Loved Ones / Share Block -->
+        <div class="share-block">
+          <div class="section-title-wrapper share-title-wrapper">
+            <h2 class="section-title">INVITE YOUR LOVED ONES</h2>
+            <div class="section-divider">
+              <img src="assets/images/floral divider.webp" alt="" class="floral-divider-img" aria-hidden="true">
+            </div>
+          </div>
+
+          <p class="share-subtitle">Help us make our day more special<br>by sharing with family and friends.</p>
+
+          <div class="share-buttons-container">
+            <button type="button" class="share-invite-btn" id="share-invite-btn">
+              <svg class="share-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.8">
+                <circle cx="18" cy="5" r="3"></circle>
+                <circle cx="6" cy="12" r="3"></circle>
+                <circle cx="18" cy="19" r="3"></circle>
+                <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+              </svg>
+              <span class="share-btn-text">COPY INVITATION LINK</span>
+            </button>
+
+            <button type="button" class="share-whatsapp-btn" id="share-whatsapp-btn">
+              <span>SHARE ON WHATSAPP 💬</span>
+            </button>
+          </div>
+
+          <div class="share-feedback" id="share-feedback"></div>
+        </div>
+
+        <!-- Closing Sign-off -->
+        <div class="closing-signoff">
+          <div class="closing-divider">
+            <img src="assets/images/floral divider.webp" alt="" class="floral-divider-img" aria-hidden="true">
+          </div>
+          <p class="closing-tagline">WITH LOVE,</p>
+          <h2 class="closing-names font-script" id="closing-names">Shristhi &amp; Ishan</h2>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox Modal for Gallery Photos -->
+    <div id="gallery-lightbox" class="gallery-lightbox" aria-hidden="true">
+      <button class="lightbox-close" id="lightbox-close" aria-label="Close Lightbox">&times;</button>
+      <img src="" alt="Zoomed Photo" id="lightbox-img" class="lightbox-img">
+    </div>
+
+  </main>
+
+  <!-- Fixed Audio Control Button -->
+  <button id="music-toggle" class="music-btn paused" aria-label="Toggle Background Music"
+    title="Play / Pause Background Music">
+    <!-- Playing Waves / Note Icon -->
+    <svg class="music-icon icon-playing" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+      stroke-linecap="round" stroke-linejoin="round">
+      <path d="M9 18V5l12-2v13"></path>
+      <circle cx="6" cy="18" r="3" fill="currentColor"></circle>
+      <circle cx="18" cy="16" r="3" fill="currentColor"></circle>
+    </svg>
+    <!-- Muted Icon -->
+    <svg class="music-icon icon-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+      stroke-linecap="round" stroke-linejoin="round">
+      <path d="M9 18V5l12-2v13"></path>
+      <circle cx="6" cy="18" r="3"></circle>
+      <circle cx="18" cy="16" r="3"></circle>
+      <line x1="1" y1="1" x2="23" y2="23" stroke-width="2.2"></line>
+    </svg>
+  </button>
+
+  <!-- Audio Element: Requested Song "Tum Ho Toh" (Tum ho toh shaamein haseen hain) -->
+  <audio id="wedding-audio" loop preload="auto">
+    <source src="assets/audio/tum-ho-toh.m4a" type="audio/mp4">
+    <source src="assets/audio/tum-ho-toh.m4a" type="audio/x-m4a">
+    <source src="assets/audio/wedding-shehnai.wav" type="audio/wav">
+  </audio>
+
+  <!-- GSAP & ScrollTrigger Animation Libraries -->
+  <script src="js/vendor/gsap.min.js"></script>
+  <script src="js/vendor/ScrollTrigger.min.js"></script>
+
+  <!-- Scripts -->
+  <script src="js/anti-scraping.js"></script>
+  <script src="js/script.js"></script>
+</body>
+
+</html>

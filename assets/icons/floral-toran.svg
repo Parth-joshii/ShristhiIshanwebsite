@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 80" fill="none" class="floral-toran-svg">
+  <defs>
+    <!-- Yellow Marigold Radial -->
+    <radialGradient id="marigoldYellow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF59D"/>
+      <stop offset="50%" stop-color="#FBC02D"/>
+      <stop offset="100%" stop-color="#F57F17"/>
+    </radialGradient>
+
+    <!-- Orange Marigold Radial -->
+    <radialGradient id="marigoldOrange" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFE082"/>
+      <stop offset="45%" stop-color="#FF9800"/>
+      <stop offset="100%" stop-color="#E65100"/>
+    </radialGradient>
+
+    <!-- Deep Mango Leaf Gradient -->
+    <linearGradient id="mangoLeaf" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4CAF50"/>
+      <stop offset="50%" stop-color="#2E7D32"/>
+      <stop offset="100%" stop-color="#1B5E20"/>
+    </linearGradient>
+
+    <!-- Golden Bell Gradient -->
+    <linearGradient id="toranBell" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF9C4"/>
+      <stop offset="50%" stop-color="#FBC02D"/>
+      <stop offset="100%" stop-color="#B78103"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Main Swag / Festoon String Line -->
+  <path d="M0 10 Q150 48 300 10 Q450 48 600 10" stroke="#795548" stroke-width="1.8" fill="none"/>
+
+  <!-- Hanging Mango Leaves (Aam Ke Patte) along the swag -->
+  <!-- Left Swag Leaves -->
+  <path d="M50 18 C50 18 42 38 48 52 C50 56 52 56 54 52 C60 38 52 18 52 18 Z" fill="url(#mangoLeaf)" stroke="#1B5E20" stroke-width="0.6"/>
+  <line x1="51" y1="18" x2="51" y2="52" stroke="#81C784" stroke-width="0.5"/>
+
+  <path d="M100 28 C100 28 92 48 98 62 C100 66 102 66 104 62 C110 48 102 28 102 28 Z" fill="url(#mangoLeaf)" stroke="#1B5E20" stroke-width="0.6"/>
+  <line x1="101" y1="28" x2="101" y2="62" stroke="#81C784" stroke-width="0.5"/>
+
+  <path d="M150 34 C150 34 142 54 148 68 C150 72 152 72 154 68 C160 54 152 34 152 34 Z" fill="url(#mangoLeaf)" stroke="#1B5E20" stroke-width="0.6"/>
+  <line x1="151" y1="34" x2="151" y2="68" stroke="#81C784" stroke-width="0.5"/>
+
+  <path d="M200 28 C200 28 192 48 198 62 C200 66 202 66 204 62 C210 48 202 28 202 28 Z" fill="url(#mangoLeaf)" stroke="#1B5E20" stroke-width="0.6"/>
+  <line x1="201" y1="28" x2="201" y2="62" stroke="#81C784" stroke-width="0.5"/>
+
+  <path d="M250 18 C250 18 242 38 248 52 C250 56 252 56 254 52 C260 38 252 18 252 18 Z" fill="url(#mangoLeaf)" stroke="#1B5E20" stroke-width="0.6"/>
+  <line x1="251" y1="18" x2="251" y2="52" stroke="#81C784" stroke-width="0.5"/>
+
+  <!-- Right Swag Leaves -->
+  <path d="M350 18 C350 18 342 38 348 52 C350 56 352 56 354 52 C360 38 352 18 352 18 Z" fill="url(#mangoLeaf)" stroke="#1B5E20" stroke-width="0.6"/>
+  <line x1="351" y1="18" x2="351" y2="52" stroke="#81C784" stroke-width="0.5"/>
+
+  <path d="M400 28 C400 28 392 48 398 62 C400 66 402 66 404 62 C410 48 402 28 402 28 Z" fill="url(#mangoLeaf)" stroke="#1B5E20" stroke-width="0.6"/>
+  <line x1="401" y1="28" x2="401" y2="62" stroke="#81C784" stroke-width="0.5"/>
+
+  <path d="M450 34 C450 34 442 54 448 68 C450 72 452 72 454 68 C460 54 452 34 452 34 Z" fill="url(#mangoLeaf)" stroke="#1B5E20" stroke-width="0.6"/>
+  <line x1="451" y1="34" x2="451" y2="68" stroke="#81C784" stroke-width="0.5"/>
+
+  <path d="M500 28 C500 28 492 48 498 62 C500 66 502 66 504 62 C510 48 502 28 502 28 Z" fill="url(#mangoLeaf)" stroke="#1B5E20" stroke-width="0.6"/>
+  <line x1="501" y1="28" x2="501" y2="62" stroke="#81C784" stroke-width="0.5"/>
+
+  <path d="M550 18 C550 18 542 38 548 52 C550 56 552 56 554 52 C560 38 552 18 552 18 Z" fill="url(#mangoLeaf)" stroke="#1B5E20" stroke-width="0.6"/>
+  <line x1="551" y1="18" x2="551" y2="52" stroke="#81C784" stroke-width="0.5"/>
+
+  <!-- Auspicious Brass Bells at Swag Apexes -->
+  <!-- Left Swag Bell -->
+  <g transform="translate(144, 38)">
+    <path d="M4 0 L10 0 L12 8 C14 11 0 11 2 8 Z" fill="url(#toranBell)"/>
+    <circle cx="7" cy="10" r="1.5" fill="#5D4037"/>
+  </g>
+  <!-- Center Swag Bell -->
+  <g transform="translate(294, 18)">
+    <path d="M4 0 L10 0 L12 9 C14 12 0 12 2 9 Z" fill="url(#toranBell)"/>
+    <circle cx="7" cy="11" r="1.8" fill="#5D4037"/>
+  </g>
+  <!-- Right Swag Bell -->
+  <g transform="translate(444, 38)">
+    <path d="M4 0 L10 0 L12 8 C14 11 0 11 2 8 Z" fill="url(#toranBell)"/>
+    <circle cx="7" cy="10" r="1.5" fill="#5D4037"/>
+  </g>
+
+  <!-- Marigold Blossoms Strung along Swag -->
+  <!-- Left to Right Marigolds with alternating Yellow & Orange petals -->
+  <!-- 0 - 150 -->
+  <circle cx="15" cy="13" r="7" fill="url(#marigoldOrange)"/>
+  <circle cx="35" cy="18" r="7.5" fill="url(#marigoldYellow)"/>
+  <circle cx="55" cy="23" r="7.5" fill="url(#marigoldOrange)"/>
+  <circle cx="75" cy="28" r="8" fill="url(#marigoldYellow)"/>
+  <circle cx="95" cy="32" r="8" fill="url(#marigoldOrange)"/>
+  <circle cx="115" cy="35" r="8.5" fill="url(#marigoldYellow)"/>
+  <circle cx="135" cy="37" r="8.5" fill="url(#marigoldOrange)"/>
+  <circle cx="155" cy="37" r="9" fill="url(#marigoldYellow)"/>
+
+  <!-- 150 - 300 -->
+  <circle cx="175" cy="35" r="8.5" fill="url(#marigoldOrange)"/>
+  <circle cx="195" cy="32" r="8" fill="url(#marigoldYellow)"/>
+  <circle cx="215" cy="28" r="8" fill="url(#marigoldOrange)"/>
+  <circle cx="235" cy="23" r="7.5" fill="url(#marigoldYellow)"/>
+  <circle cx="255" cy="18" r="7.5" fill="url(#marigoldOrange)"/>
+  <circle cx="275" cy="13" r="7" fill="url(#marigoldYellow)"/>
+  <circle cx="300" cy="10" r="8.5" fill="url(#marigoldOrange)"/>
+
+  <!-- 300 - 450 -->
+  <circle cx="325" cy="13" r="7" fill="url(#marigoldYellow)"/>
+  <circle cx="345" cy="18" r="7.5" fill="url(#marigoldOrange)"/>
+  <circle cx="365" cy="23" r="7.5" fill="url(#marigoldYellow)"/>
+  <circle cx="385" cy="28" r="8" fill="url(#marigoldOrange)"/>
+  <circle cx="405" cy="32" r="8" fill="url(#marigoldYellow)"/>
+  <circle cx="425" cy="35" r="8.5" fill="url(#marigoldOrange)"/>
+  <circle cx="445" cy="37" r="8.5" fill="url(#marigoldYellow)"/>
+  <circle cx="465" cy="37" r="9" fill="url(#marigoldOrange)"/>
+
+  <!-- 450 - 600 -->
+  <circle cx="485" cy="35" r="8.5" fill="url(#marigoldYellow)"/>
+  <circle cx="505" cy="32" r="8" fill="url(#marigoldOrange)"/>
+  <circle cx="525" cy="28" r="8" fill="url(#marigoldYellow)"/>
+  <circle cx="545" cy="23" r="7.5" fill="url(#marigoldOrange)"/>
+  <circle cx="565" cy="18" r="7.5" fill="url(#marigoldYellow)"/>
+  <circle cx="585" cy="13" r="7" fill="url(#marigoldOrange)"/>
+</svg>
