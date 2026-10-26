@@ -1,6 +1,6 @@
 /* ==========================================================================
    ANTI-SCRAPING & CONTENT PROTECTION SHIELD
-   Shristhi & Ishan Royal Wedding Invitation
+   Piyush & Sakshi Royal Wedding Invitation
    ========================================================================== */
 
 (function () {
@@ -99,7 +99,7 @@
   try {
     const warningTitle = 'font-size: 18px; font-weight: bold; color: #8B1E3F; font-family: serif;';
     const warningBody = 'font-size: 12px; color: #333333; line-height: 1.5;';
-    console.log('%c⚠️ SHRISTHI & ISHAN ROYAL WEDDING INVITATION ⚠️', warningTitle);
+    console.log('%c⚠️ PIYUSH & SAKSHI ROYAL WEDDING INVITATION ⚠️', warningTitle);
     console.log(
       '%cThis website and all its media, artwork, audio, and content are private personal property.\n' +
       'Unauthorized scraping, automated downloading, or reproduction is strictly prohibited.',

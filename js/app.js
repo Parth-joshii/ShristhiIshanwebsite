@@ -132,11 +132,11 @@ function initCalendar() {
   const gcalBtn = document.getElementById('gcal-add-btn');
   if (!gcalBtn) return;
 
-  const title = encodeURIComponent("Wedding of Shristhi & Ishan");
-  const details = encodeURIComponent("We invite you to join our traditional wedding celebration (Vivah Sanskar). 123 Anywhere St., Any City.");
-  const location = encodeURIComponent("123 Anywhere St., Any City, ST 12345");
-  // Sunday, July 13, 2027 8:30 PM IST (UTC 15:00)
-  const dates = "20270713T150000Z/20270713T200000Z";
+  const title = encodeURIComponent("Wedding of Piyush & Sakshi");
+  const details = encodeURIComponent("We invite you to join our traditional wedding celebration (Vivah Sanskar) at Ravanyas, Khargone, Madhya Pradesh.");
+  const location = encodeURIComponent("Ravanyas, Khargone, Madhya Pradesh, India");
+  // Friday, January 29, 2027 7:00 PM IST (UTC 13:30)
+  const dates = "20270129T133000Z/20270129T183000Z";
 
   gcalBtn.addEventListener('click', () => {
     const url = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${title}&dates=${dates}&details=${details}&location=${location}`;
@@ -163,7 +163,7 @@ function initRsvpForm() {
     const message = form.querySelector('[name="guest_wishes"]').value.trim();
 
     // Store in localStorage
-    const saved = JSON.parse(localStorage.getItem('shristhi_ishan_rsvps') || '[]');
+    const saved = JSON.parse(localStorage.getItem('piyush_sakshi_rsvps') || '[]');
     saved.push({
       id: Date.now(),
       name,
@@ -173,7 +173,7 @@ function initRsvpForm() {
       message,
       date: new Date().toLocaleDateString()
     });
-    localStorage.setItem('shristhi_ishan_rsvps', JSON.stringify(saved));
+    localStorage.setItem('piyush_sakshi_rsvps', JSON.stringify(saved));
 
     // If a blessing was written, add to the blessings list
     if (message) {
@@ -208,19 +208,19 @@ function initRsvpForm() {
    ========================================================================== */
 const INITIAL_BLESSINGS = [
   {
-    name: "Dr. & Mrs. R. K. Sharma",
-    relation: "Family Elders",
-    text: "May Lord Ganesha bestow His choicest blessings on Shristhi and Ishan as they unite in holy matrimony. Wishing you both lifetime of prosperity and laughter."
+    name: "Elder Family Members",
+    relation: "Joshi Family Elders",
+    text: "May Lord Ganesha bestow His choicest blessings on Piyush and Sakshi as they unite in holy matrimony. Wishing you both a lifetime of prosperity, health, and laughter."
   },
   {
-    name: "Sunil & Neeta Verma",
+    name: "Sunil & Neeta Joshi",
     relation: "Uncle & Aunt",
-    text: "So thrilled for our dear Ishan and wonderful Shristhi! We are eagerly looking forward to celebrating the Vivah with all the family."
+    text: "So thrilled for our dear Piyush and wonderful Sakshi! We are eagerly looking forward to celebrating the Vivah with the entire Joshi family."
   },
   {
     name: "Akash & Tanya",
     relation: "Cousins",
-    text: "The most beautiful couple! Counting down the days for the Sangeet dance and Baraat. Lots of love always!"
+    text: "The most beautiful couple! Counting down the days for the Sangeet dance, Haldi, and grand Baraat. Lots of love always!"
   }
 ];
 

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   SCRIPT.JS — SHRISTHI & ISHAN ROYAL WEDDING INVITATION
+   SCRIPT.JS — PIYUSH & SAKSHI ROYAL WEDDING INVITATION
    Dynamic Animations, GSAP ScrollTrigger, and Romantic Petal Physics Engine
    Mechanics adapted from piyushwedssakshii.vercel.app
    ========================================================================== */
@@ -128,10 +128,25 @@ function animateHeroEntrance() {
 
   const tl = gsap.timeline();
 
+  // Desktop flank cards fade in gracefully from sides
+  if (window.innerWidth >= 992) {
+    tl.fromTo('.hero-flank-left',
+      { opacity: 0, x: -35 },
+      { opacity: 1, x: 0, duration: 1.2, ease: 'power2.out' },
+      0
+    )
+    .fromTo('.hero-flank-right',
+      { opacity: 0, x: 35 },
+      { opacity: 1, x: 0, duration: 1.2, ease: 'power2.out' },
+      0
+    );
+  }
+
   // 1. PHOTO ANIMATION: Smooth, luxurious scaling & fade
   tl.fromTo('.hero-illustration-wrapper',
     { opacity: 0, scale: 0.95, y: 16 },
-    { opacity: 1, scale: 1, y: 0, duration: 1.4, ease: 'power2.out' }
+    { opacity: 1, scale: 1, y: 0, duration: 1.4, ease: 'power2.out' },
+    0.1
   )
   // 2. TEXT ANIMATIONS: Refined, elegant typography entrance
   .fromTo('.tagline-top',
@@ -139,7 +154,7 @@ function animateHeroEntrance() {
     { opacity: 1, y: 0, duration: 0.8, ease: 'power2.out' },
     '-=0.8'
   )
-  .fromTo('.name-bride',
+  .fromTo('.name-groom',
     { opacity: 0, y: 14 },
     { opacity: 1, y: 0, duration: 0.95, ease: 'power2.out' },
     '-=0.5'
@@ -149,12 +164,12 @@ function animateHeroEntrance() {
     { opacity: 1, duration: 0.55, ease: 'power2.out' },
     '-=0.4'
   )
-  .fromTo('.name-groom',
+  .fromTo('.name-bride',
     { opacity: 0, y: 14 },
     { opacity: 1, y: 0, duration: 0.95, ease: 'power2.out' },
     '-=0.5'
   )
-  .fromTo('.tagline-bottom',
+  .fromTo('.hero-details-badges',
     { opacity: 0, y: 10 },
     { opacity: 1, y: 0, duration: 0.8, ease: 'power2.out' },
     '-=0.4'
@@ -293,7 +308,7 @@ function initScratchCard() {
       ctx.fillText('WITH LOVE', width / 2, height / 2 - 12);
 
       ctx.font = '600 12px Cormorant Garamond, serif';
-      ctx.fillText('SHRISTHI & ISHAN', width / 2, height / 2 + 12);
+      ctx.fillText('PIYUSH & SAKSHI', width / 2, height / 2 + 12);
       ctx.fillText('INVITE YOU', width / 2, height / 2 + 30);
 
       ctx.strokeStyle = 'rgba(255,255,255,0.45)';
@@ -451,10 +466,10 @@ function initScratchCard() {
 }
 
 /* ==========================================================================
-   7. REAL-TIME WEDDING COUNTDOWN (Sunday, July 13, 2027, 8:30 PM IST)
+   7. REAL-TIME WEDDING COUNTDOWN (Friday, January 29, 2027, 7:00 PM IST)
    ========================================================================== */
 function initCountdown() {
-  const targetDate = new Date('2027-07-13T20:30:00+05:30').getTime();
+  const targetDate = new Date('2027-01-29T19:00:00+05:30').getTime();
 
   const daysEl = document.getElementById('countdown-days');
   const hoursEl = document.getElementById('countdown-hours');
@@ -508,7 +523,7 @@ function initGalleryLightbox() {
       if (!img) return;
 
       lightboxImg.src = img.src;
-      lightboxImg.alt = img.alt || 'Shristhi & Ishan Wedding Memory';
+      lightboxImg.alt = img.alt || 'Piyush & Sakshi Wedding Memory';
       if (lightboxCaption) {
         lightboxCaption.textContent = card.dataset.caption || img.alt || '';
       }
@@ -617,7 +632,7 @@ function initRsvpAndShare() {
       const msg = document.getElementById('guest-message')?.value.trim() || '';
 
       const text = encodeURIComponent(
-        `Hello Shristhi & Ishan! 🌸\n` +
+        `Hello Piyush & Sakshi! 🌸\n` +
         `We are delighted to RSVP for your royal wedding!\n` +
         `• Name: ${name}\n` +
         `• Attending Guests: ${count}\n` +
@@ -647,8 +662,8 @@ function initRsvpAndShare() {
   if (shareWaBtn) {
     shareWaBtn.addEventListener('click', () => {
       const text = encodeURIComponent(
-        `🌸 Shristhi & Ishan's Royal Wedding Invitation 🌸\n` +
-        `Together with their families, you are cordially invited to celebrate their holy union on July 13th, 2027!\n\n` +
+        `🌸 Piyush & Sakshi's Royal Wedding Invitation 🌸\n` +
+        `Together with their families, you are cordially invited to celebrate their holy union from January 26 to 29, 2027!\n\n` +
         `Open Invitation: ${window.location.href}`
       );
       window.open(`https://wa.me/?text=${text}`, '_blank');

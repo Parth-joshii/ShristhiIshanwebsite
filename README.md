@@ -1,4 +1,4 @@
-# Shristhi & Ishan — Royal Wedding Invitation
+# Piyush & Sakshi — Royal Wedding Invitation
 
 A luxury, interactive, animated royal Indian wedding invitation website built with HTML5, CSS3, and JavaScript.
 
