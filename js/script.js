@@ -605,7 +605,9 @@ function initRsvpAndShare() {
   const feedback = document.getElementById('rsvp-feedback');
   const waBtn = document.getElementById('rsvp-whatsapp-btn');
   const shareCopyBtn = document.getElementById('share-invite-btn');
-  const shareWaBtn = document.getElementById('share-whatsapp-btn');
+  const shareGroomBtn = document.getElementById('share-groom-btn');
+  const shareBrideBtn = document.getElementById('share-bride-btn');
+  const shareCoupleBtn = document.getElementById('share-couple-btn');
   const shareFeedback = document.getElementById('share-feedback');
 
   if (form) {
@@ -613,10 +615,10 @@ function initRsvpAndShare() {
       e.preventDefault();
       const name = document.getElementById('guest-name').value.trim();
       const count = document.getElementById('guest-count').value;
-      const msg = document.getElementById('guest-message').value.trim();
+      const side = document.getElementById('guest-side')?.value || 'Guest';
 
       if (feedback) {
-        feedback.innerHTML = `✨ Thank you, <strong>${name}</strong>! Your RSVP for ${count} guest(s) has been recorded with love.`;
+        feedback.innerHTML = `✨ Thank you, <strong>${name}</strong> (${side})! Your RSVP for ${count} guest(s) has been recorded with love.`;
         feedback.style.color = '#29482D';
       }
 
@@ -628,6 +630,7 @@ function initRsvpAndShare() {
   if (waBtn) {
     waBtn.addEventListener('click', () => {
       const name = document.getElementById('guest-name')?.value.trim() || 'Guest';
+      const side = document.getElementById('guest-side')?.value || 'Guest of Both';
       const count = document.getElementById('guest-count')?.value || '1';
       const msg = document.getElementById('guest-message')?.value.trim() || '';
 
@@ -635,9 +638,10 @@ function initRsvpAndShare() {
         `Hello Piyush & Sakshi! 🌸\n` +
         `We are delighted to RSVP for your royal wedding!\n` +
         `• Name: ${name}\n` +
+        `• Attending With: ${side}\n` +
         `• Attending Guests: ${count}\n` +
         (msg ? `• Message: "${msg}"\n` : '') +
-        `Looking forward to celebrating with you! ✨`
+        `Looking forward to celebrating with both families! ✨`
       );
 
       window.open(`https://wa.me/?text=${text}`, '_blank');
@@ -658,13 +662,52 @@ function initRsvpAndShare() {
     });
   }
 
-  // Share on WhatsApp
-  if (shareWaBtn) {
-    shareWaBtn.addEventListener('click', () => {
+  // 1. Share from Groom's Side (वर पक्ष / Joshi Family)
+  if (shareGroomBtn) {
+    shareGroomBtn.addEventListener('click', () => {
       const text = encodeURIComponent(
-        `🌸 Piyush & Sakshi's Royal Wedding Invitation 🌸\n` +
-        `Together with their families, you are cordially invited to celebrate their holy union from January 26 to 29, 2027!\n\n` +
-        `Open Invitation: ${window.location.href}`
+        `🌸 *|| श्री गणेशाय नमः ||* 🌸\n` +
+        `*शुभ विवाह निमंत्रण — Piyush & Sakshi*\n\n` +
+        `Dear Family & Friends,\n` +
+        `With great joy, *The Joshi Family* warmly invites you to celebrate the royal wedding of our beloved:\n` +
+        `🤵 *Piyush* with 👰 *Sakshi*\n\n` +
+        `📅 Dates: January 26 – 29, 2027\n` +
+        `📍 Venue: Maa Reva Nyas, Khargone (M.P.)\n\n` +
+        `We look forward to celebrating all 9 auspicious ceremonies and seeking your blessings! ✨\n\n` +
+        `Open our complete wedding invitation, itinerary & attire guide:\n` +
+        `${window.location.href}`
+      );
+      window.open(`https://wa.me/?text=${text}`, '_blank');
+    });
+  }
+
+  // 2. Share from Bride's Side (वधू पक्ष / Sakshi's Family)
+  if (shareBrideBtn) {
+    shareBrideBtn.addEventListener('click', () => {
+      const text = encodeURIComponent(
+        `🌸 *|| श्री गणेशाय नमः ||* 🌸\n` +
+        `*शुभ विवाह निमंत्रण — Sakshi & Piyush*\n\n` +
+        `Dear Family & Friends,\n` +
+        `With boundless joy and warm hearts, our family cordially invites you to celebrate the auspicious wedding of our beloved:\n` +
+        `👰 *Sakshi* with 🤵 *Piyush*\n\n` +
+        `📅 Dates: January 26 – 29, 2027\n` +
+        `📍 Venue: Maa Reva Nyas, Khargone (M.P.)\n\n` +
+        `Please join us to shower your love and blessings upon the couple! ✨\n\n` +
+        `Open our complete wedding invitation, itinerary & attire guide:\n` +
+        `${window.location.href}`
+      );
+      window.open(`https://wa.me/?text=${text}`, '_blank');
+    });
+  }
+
+  // 3. Share as the Couple (Piyush & Sakshi)
+  if (shareCoupleBtn) {
+    shareCoupleBtn.addEventListener('click', () => {
+      const text = encodeURIComponent(
+        `🌸 *Piyush & Sakshi's Royal Wedding Invitation* 🌸\n` +
+        `*Together with our families*, we joyfully invite you to celebrate our holy union from January 26 to 29, 2027 at Maa Reva Nyas, Khargone!\n\n` +
+        `We can't wait to celebrate every ritual with you. View our wedding card & itinerary:\n` +
+        `${window.location.href}`
       );
       window.open(`https://wa.me/?text=${text}`, '_blank');
     });

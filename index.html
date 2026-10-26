@@ -91,7 +91,8 @@
         </div>
         <p class="gate-wing-shloka shimmer-gold-text">|| शुभ विवाह ||</p>
         <span class="gate-wing-kicker">CORDIALLY INVITED BY</span>
-        <h2 class="gate-wing-family">The Joshi Family</h2>
+        <h2 class="gate-wing-family">Together with Both Families</h2>
+        <p class="gate-wing-subfamily" style="font-family: var(--font-accent); font-size: 0.78rem; letter-spacing: 1.5px; color: #ECC880; margin-top: 0.2rem; text-transform: uppercase;">The Joshi &amp; Bride's Families</p>
 
         <div class="gate-wing-divider">
           <img src="assets/images/floral divider.webp" alt="" class="gate-wing-divider-img">
@@ -280,8 +281,8 @@
 
             <div class="flank-info-box">
               <span class="flank-info-label">CORDIALLY INVITED BY</span>
-              <strong class="flank-info-value">The Joshi Family</strong>
-              <span class="flank-info-venue">Bless our couple with your presence</span>
+              <strong class="flank-info-value">Both Families</strong>
+              <span class="flank-info-venue">The Joshi &amp; Bride's Families</span>
             </div>
 
             <a href="#events" class="flank-cta-button">
@@ -926,7 +927,7 @@
           </p>
           <p class="family-message-signoff">
             With endless love &amp; warm regards,<br>
-            <strong class="joshi-family-name">The Joshi Family! 🙏</strong>
+            <strong class="joshi-family-name">The Joshi &amp; Bride's Families! 🙏</strong>
           </p>
         </div>
       </div>
@@ -1126,7 +1127,7 @@
 
           <div class="shagun-qr-wrapper" id="shagun-qr-wrapper" style="display:none;">
             <p class="shagun-upi-text">UPI ID: <strong>piyush.sakshi.wedding@upi</strong></p>
-            <p class="shagun-subtext">With heartfelt gratitude and love from the Joshi Family.</p>
+            <p class="shagun-subtext">With heartfelt gratitude and love from both families.</p>
           </div>
         </div>
       </div>
@@ -1194,6 +1195,20 @@
               <span class="select-arrow">⌄</span>
             </div>
 
+            <!-- Attending Side Selection (Bride or Groom side) -->
+            <div class="input-with-icon select-wrapper">
+              <svg class="form-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+              </svg>
+              <select id="guest-side" name="side" class="form-input form-select" required>
+                <option value="" disabled selected>Attending With (पक्ष चुनें)</option>
+                <option value="Groom's Side (Piyush &amp; Joshi Family)">Groom's Side — Piyush &amp; Joshi Family (वर पक्ष)</option>
+                <option value="Bride's Side (Sakshi &amp; Family)">Bride's Side — Sakshi &amp; Family (वधू पक्ष)</option>
+                <option value="Both Families / Friends">Friends &amp; Well-Wishers of Both (दोनों पक्ष)</option>
+              </select>
+              <span class="select-arrow">⌄</span>
+            </div>
+
             <!-- Message Field -->
             <div class="input-with-icon textarea-wrapper">
               <svg class="form-icon icon-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
@@ -1230,7 +1245,39 @@
 
           <p class="share-subtitle">Help us make our day more special<br>by sharing with family and friends.</p>
 
-          <div class="share-buttons-container">
+          <div class="share-options-grid">
+            <!-- Groom Side Share -->
+            <button type="button" class="share-btn-dual share-btn-groom" id="share-groom-btn" title="Share WhatsApp invite from Groom's Side">
+              <span class="share-btn-emoji">🤵</span>
+              <span class="share-btn-col">
+                <strong>Share from Groom's Side</strong>
+                <small>Piyush &amp; Joshi Family (वर पक्ष)</small>
+              </span>
+              <span class="share-wa-tag">WhatsApp 💬</span>
+            </button>
+
+            <!-- Bride Side Share -->
+            <button type="button" class="share-btn-dual share-btn-bride" id="share-bride-btn" title="Share WhatsApp invite from Bride's Side">
+              <span class="share-btn-emoji">👰</span>
+              <span class="share-btn-col">
+                <strong>Share from Bride's Side</strong>
+                <small>Sakshi &amp; Family (वधू पक्ष)</small>
+              </span>
+              <span class="share-wa-tag">WhatsApp 💬</span>
+            </button>
+
+            <!-- Couple Share -->
+            <button type="button" class="share-btn-dual share-btn-couple" id="share-couple-btn" title="Share WhatsApp invite as Couple">
+              <span class="share-btn-emoji">💑</span>
+              <span class="share-btn-col">
+                <strong>Share as Piyush &amp; Sakshi</strong>
+                <small>Direct Couple Invitation (दोनों पक्ष)</small>
+              </span>
+              <span class="share-wa-tag">WhatsApp 💬</span>
+            </button>
+          </div>
+
+          <div class="share-copy-row">
             <button type="button" class="share-invite-btn" id="share-invite-btn">
               <svg class="share-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                 stroke-width="1.8">
@@ -1241,10 +1288,6 @@
                 <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
               </svg>
               <span class="share-btn-text">COPY INVITATION LINK</span>
-            </button>
-
-            <button type="button" class="share-whatsapp-btn" id="share-whatsapp-btn">
-              <span>SHARE ON WHATSAPP 💬</span>
             </button>
           </div>
 
@@ -1258,7 +1301,7 @@
           </div>
           <p class="closing-tagline">WITH LOVE,</p>
           <h2 class="closing-names font-script" id="closing-names">Piyush &amp; Sakshi</h2>
-          <p style="font-family: var(--font-heading); color: var(--color-gold-dark); letter-spacing: 1.5px; margin-top: 0.4rem; font-size: 1rem;">&bull; THE JOSHI FAMILY &bull;</p>
+          <p style="font-family: var(--font-heading); color: var(--color-gold-dark); letter-spacing: 1.5px; margin-top: 0.4rem; font-size: 0.95rem;">&bull; THE JOSHI FAMILY &amp; BOTH FAMILIES &bull;</p>
         </div>
       </div>
     </section>
