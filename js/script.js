@@ -681,14 +681,14 @@ function initRsvpAndShare() {
     });
   }
 
-  // 2. Share from Bride's Side (वधू पक्ष / Sakshi's Family)
+  // 2. Share from Bride's Side (वधू पक्ष / The Tare Family)
   if (shareBrideBtn) {
     shareBrideBtn.addEventListener('click', () => {
       const text = encodeURIComponent(
         `🌸 *|| श्री गणेशाय नमः ||* 🌸\n` +
         `*शुभ विवाह निमंत्रण — Sakshi & Piyush*\n\n` +
         `Dear Family & Friends,\n` +
-        `With boundless joy and warm hearts, our family cordially invites you to celebrate the auspicious wedding of our beloved:\n` +
+        `With boundless joy and warm hearts, *The Tare Family* cordially invites you to celebrate the auspicious wedding of our beloved daughter:\n` +
         `👰 *Sakshi* with 🤵 *Piyush*\n\n` +
         `📅 Dates: January 26 – 29, 2027\n` +
         `📍 Venue: Maa Reva Nyas, Khargone (M.P.)\n\n` +
@@ -705,7 +705,7 @@ function initRsvpAndShare() {
     shareCoupleBtn.addEventListener('click', () => {
       const text = encodeURIComponent(
         `🌸 *Piyush & Sakshi's Royal Wedding Invitation* 🌸\n` +
-        `*Together with our families*, we joyfully invite you to celebrate our holy union from January 26 to 29, 2027 at Maa Reva Nyas, Khargone!\n\n` +
+        `*Together with the Joshi & Tare Families*, we joyfully invite you to celebrate our holy union from January 26 to 29, 2027 at Maa Reva Nyas, Khargone!\n\n` +
         `We can't wait to celebrate every ritual with you. View our wedding card & itinerary:\n` +
         `${window.location.href}`
       );
