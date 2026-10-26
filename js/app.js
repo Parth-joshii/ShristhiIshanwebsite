@@ -133,8 +133,8 @@ function initCalendar() {
   if (!gcalBtn) return;
 
   const title = encodeURIComponent("Wedding of Piyush & Sakshi");
-  const details = encodeURIComponent("We invite you to join our traditional wedding celebration (Vivah Sanskar) at Ravanyas, Khargone, Madhya Pradesh.");
-  const location = encodeURIComponent("Ravanyas, Khargone, Madhya Pradesh, India");
+  const details = encodeURIComponent("We invite you to join our traditional wedding celebration (Vivah Sanskar) at Maa Reva Nyas, Khargone, Madhya Pradesh.");
+  const location = encodeURIComponent("Maa Reva Nyas, Sanawad Road, Khargone, Madhya Pradesh, India");
   // Friday, January 29, 2027 7:00 PM IST (UTC 13:30)
   const dates = "20270129T133000Z/20270129T183000Z";
 
