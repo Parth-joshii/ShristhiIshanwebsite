@@ -13,7 +13,6 @@ document.addEventListener('DOMContentLoaded', () => {
   initScratchCard();
   initCountdown();
   initGalleryLightbox();
-  initShagunToggle();
   initRsvpAndShare();
   initAudioPlayer();
   initScrollAnimations();
@@ -558,42 +557,6 @@ function initGalleryLightbox() {
   if (closeBtn) closeBtn.addEventListener('click', close);
   lightbox.addEventListener('click', (e) => {
     if (e.target === lightbox) close();
-  });
-}
-
-/* ==========================================================================
-   9. BLESSINGS & SHAGUN TOGGLE
-   ========================================================================== */
-function initShagunToggle() {
-  const btn = document.getElementById('shagun-toggle-btn');
-  const wrapper = document.getElementById('shagun-qr-wrapper');
-
-  if (!btn || !wrapper) return;
-
-  btn.addEventListener('click', () => {
-    const isHidden = wrapper.style.display === 'none' || !wrapper.style.display;
-    if (isHidden) {
-      wrapper.style.display = 'block';
-      if (typeof gsap !== 'undefined') {
-        gsap.fromTo(wrapper, { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.5, ease: 'power2.out' });
-      }
-      btn.innerHTML = '<span>▲ HIDE DETAILS ▲</span>';
-    } else {
-      if (typeof gsap !== 'undefined') {
-        gsap.to(wrapper, {
-          opacity: 0,
-          y: 10,
-          duration: 0.35,
-          ease: 'power2.in',
-          onComplete: () => {
-            wrapper.style.display = 'none';
-          }
-        });
-      } else {
-        wrapper.style.display = 'none';
-      }
-      btn.innerHTML = '<span>✦ BLESS THE COUPLE (SHAGUN) ✦</span>';
-    }
   });
 }
 

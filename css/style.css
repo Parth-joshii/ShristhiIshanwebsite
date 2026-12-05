@@ -483,7 +483,6 @@ img, video, canvas {
   }
 
   .event-card,
-  .shagun-card,
   .location-map-card {
     padding-left: 1rem;
     padding-right: 1rem;
@@ -1607,76 +1606,6 @@ img, video, canvas {
   display: flex;
   align-items: center;
   justify-content: center;
-}
-
-/* ==========================================================================
-   9. BLESSINGS & SHAGUN
-   ========================================================================== */
-.shagun-section {
-  position: relative;
-  padding: clamp(2.5rem, 5vh, 4rem) 0;
-  text-align: center;
-}
-
-.shagun-card {
-  position: relative;
-  background: linear-gradient(180deg, rgba(255, 252, 247, 0.98), rgba(244, 232, 217, 0.96));
-  border: 1px solid rgba(197, 160, 89, 0.8);
-  border-radius: 18px;
-  padding: 2.2rem 1.4rem;
-  box-shadow: 0 18px 36px rgba(61, 39, 27, 0.08), 0 0 18px rgba(197, 160, 89, 0.12);
-  max-width: 540px;
-  margin: 0 auto;
-}
-
-.shagun-note {
-  font-size: clamp(0.88rem, 1.8vw, 1.05rem);
-  font-family: var(--font-heading);
-  color: var(--color-warm-brown);
-  font-style: italic;
-  line-height: 1.65;
-  margin-bottom: 1.5rem;
-}
-
-.shagun-toggle-btn {
-  background: linear-gradient(135deg, var(--color-wedding-red) 0%, var(--color-wine-light) 100%);
-  color: #FFFFFF;
-  border: 1px solid var(--color-gold-line);
-  padding: 0.85rem 1.8rem;
-  border-radius: 50px;
-  font-family: var(--font-accent);
-  font-size: 0.82rem;
-  letter-spacing: 2px;
-  font-weight: 600;
-  cursor: pointer;
-  box-shadow: 0 4px 15px rgba(88, 22, 37, 0.3);
-  transition: all 0.3s;
-}
-
-.shagun-toggle-btn:hover {
-  transform: translateY(-2px);
-  filter: brightness(1.1);
-}
-
-.shagun-qr-wrapper {
-  margin-top: 1.5rem;
-  padding: 1.2rem;
-  background: linear-gradient(180deg, #fffdf9, #f8f0e7);
-  border: 1px dashed rgba(197, 160, 89, 0.8);
-  border-radius: 12px;
-  animation: fadeIn 0.4s ease;
-  box-shadow: inset 0 1px 3px rgba(73, 49, 34, 0.04);
-}
-
-.shagun-upi-text {
-  font-size: 0.95rem;
-  color: var(--color-wedding-red);
-}
-
-.shagun-subtext {
-  font-size: 0.82rem;
-  color: var(--color-text-muted);
-  margin-top: 0.3rem;
 }
 
 /* ==========================================================================
