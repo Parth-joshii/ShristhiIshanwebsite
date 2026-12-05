@@ -488,15 +488,12 @@ img, video, canvas {
     padding-right: 1rem;
   }
 
-  .form-actions-row,
-  .share-buttons-container {
+  .form-actions-row {
     flex-direction: column;
   }
 
   .rsvp-submit-btn,
-  .rsvp-whatsapp-btn,
-  .share-invite-btn,
-  .share-whatsapp-btn {
+  .rsvp-whatsapp-btn {
     width: 100%;
   }
 }
@@ -1748,150 +1745,6 @@ img, video, canvas {
   font-size: 0.88rem;
   color: var(--color-emerald-deep);
   font-weight: 600;
-}
-
-/* Share Block */
-.share-block {
-  margin-top: 3rem;
-  padding-top: 2.5rem;
-  border-top: 1px dashed rgba(197, 160, 89, 0.45);
-  max-width: 600px;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-.share-subtitle {
-  font-size: 0.9rem;
-  color: var(--color-warm-brown);
-  line-height: 1.6;
-  margin-bottom: 1.5rem;
-}
-
-.share-buttons-container {
-  display: flex;
-  flex-direction: column;
-  gap: 0.8rem;
-}
-
-/* Dual-Family WhatsApp Share Options */
-.share-options-grid {
-  display: flex;
-  flex-direction: column;
-  gap: 0.85rem;
-  width: 100%;
-  max-width: 640px;
-  margin: 1.2rem auto 0.8rem;
-}
-
-@media (min-width: 640px) {
-  .share-options-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 0.9rem;
-  }
-  .share-btn-couple {
-    grid-column: 1 / -1;
-  }
-}
-
-.share-btn-dual {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  padding: 0.85rem 1rem;
-  border-radius: 14px;
-  border: 1.5px solid var(--color-gold-line);
-  background: linear-gradient(145deg, rgba(255, 252, 248, 0.98), rgba(246, 237, 224, 0.95));
-  text-align: left;
-  cursor: pointer;
-  box-shadow: 0 4px 14px rgba(59, 42, 32, 0.08);
-  transition: all 0.25s ease;
-  position: relative;
-}
-
-.share-btn-dual:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 8px 22px rgba(59, 42, 32, 0.16), var(--gold-glow);
-  border-color: #25D366;
-  background: linear-gradient(145deg, #FFFFFF, rgba(255, 248, 238, 0.98));
-}
-
-.share-btn-emoji {
-  font-size: 1.55rem;
-  flex-shrink: 0;
-}
-
-.share-btn-col {
-  display: flex;
-  flex-direction: column;
-  flex: 1;
-}
-
-.share-btn-col strong {
-  font-family: var(--font-heading);
-  font-size: 0.92rem;
-  color: var(--color-primary);
-  font-weight: 700;
-  line-height: 1.2;
-}
-
-.share-btn-col small {
-  font-family: var(--font-sans);
-  font-size: 0.72rem;
-  color: var(--color-gold-dark);
-  margin-top: 2px;
-}
-
-.share-wa-tag {
-  flex-shrink: 0;
-  background: #25D366;
-  color: #FFFFFF;
-  font-family: var(--font-sans);
-  font-size: 0.7rem;
-  font-weight: 600;
-  padding: 0.28rem 0.6rem;
-  border-radius: 20px;
-  box-shadow: 0 2px 6px rgba(37, 211, 102, 0.35);
-}
-
-.share-copy-row {
-  display: flex;
-  justify-content: center;
-  margin-top: 0.6rem;
-  width: 100%;
-}
-
-.share-invite-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.6rem;
-  padding: 0.75rem 1.6rem;
-  border-radius: 50px;
-  font-family: var(--font-accent);
-  font-size: 0.8rem;
-  letter-spacing: 1.5px;
-  font-weight: 600;
-  text-transform: uppercase;
-  cursor: pointer;
-  border: 1px solid var(--color-gold-line);
-  background: var(--color-card-bg);
-  color: var(--color-wedding-red);
-  box-shadow: 0 4px 12px rgba(59, 42, 32, 0.08);
-  transition: all 0.3s;
-}
-
-.share-invite-btn:hover {
-  transform: translateY(-2px);
-  background: var(--color-wedding-red);
-  color: #FFFFFF;
-  box-shadow: 0 6px 18px rgba(88, 22, 37, 0.25);
-}
-
-.share-feedback {
-  font-size: 0.8rem;
-  color: var(--color-emerald-deep);
-  margin-top: 0.5rem;
 }
 
 /* Closing Sign-off */

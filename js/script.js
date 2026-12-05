@@ -13,7 +13,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initScratchCard();
   initCountdown();
   initGalleryLightbox();
-  initRsvpAndShare();
+  initRsvp();
   initAudioPlayer();
   initScrollAnimations();
   initPushpaVrishti();
@@ -561,17 +561,12 @@ function initGalleryLightbox() {
 }
 
 /* ==========================================================================
-   10. RSVP & SHARING LOGIC (WITH WHATSAPP SYNC)
+   10. RSVP LOGIC (WITH WHATSAPP SYNC)
    ========================================================================== */
-function initRsvpAndShare() {
+function initRsvp() {
   const form = document.getElementById('rsvp-form');
   const feedback = document.getElementById('rsvp-feedback');
   const waBtn = document.getElementById('rsvp-whatsapp-btn');
-  const shareCopyBtn = document.getElementById('share-invite-btn');
-  const shareGroomBtn = document.getElementById('share-groom-btn');
-  const shareBrideBtn = document.getElementById('share-bride-btn');
-  const shareCoupleBtn = document.getElementById('share-couple-btn');
-  const shareFeedback = document.getElementById('share-feedback');
 
   if (form) {
     form.addEventListener('submit', (e) => {
@@ -607,71 +602,6 @@ function initRsvpAndShare() {
         `Looking forward to celebrating with both families! ✨`
       );
 
-      window.open(`https://wa.me/?text=${text}`, '_blank');
-    });
-  }
-
-  // Copy Invitation Link
-  if (shareCopyBtn) {
-    shareCopyBtn.addEventListener('click', () => {
-      navigator.clipboard.writeText(window.location.href).then(() => {
-        if (shareFeedback) {
-          shareFeedback.textContent = '✓ Invitation link copied to clipboard!';
-          setTimeout(() => shareFeedback.textContent = '', 3500);
-        }
-      }).catch(() => {
-        if (shareFeedback) shareFeedback.textContent = 'Link: ' + window.location.href;
-      });
-    });
-  }
-
-  // 1. Share from Groom's Side (वर पक्ष / Joshi Family)
-  if (shareGroomBtn) {
-    shareGroomBtn.addEventListener('click', () => {
-      const text = encodeURIComponent(
-        `🌸 *|| श्री गणेशाय नमः ||* 🌸\n` +
-        `*शुभ विवाह निमंत्रण — Piyush & Sakshi*\n\n` +
-        `Dear Family & Friends,\n` +
-        `With great joy, *The Joshi Family* warmly invites you to celebrate the royal wedding of our beloved:\n` +
-        `🤵 *Piyush* with 👰 *Sakshi*\n\n` +
-        `📅 Dates: January 26 – 29, 2027\n` +
-        `📍 Venue: Maa Reva Nyas, Khargone (M.P.)\n\n` +
-        `We look forward to celebrating all 9 auspicious ceremonies and seeking your blessings! ✨\n\n` +
-        `Open our complete wedding invitation, itinerary & attire guide:\n` +
-        `${window.location.href}`
-      );
-      window.open(`https://wa.me/?text=${text}`, '_blank');
-    });
-  }
-
-  // 2. Share from Bride's Side (वधू पक्ष / The Tare Family)
-  if (shareBrideBtn) {
-    shareBrideBtn.addEventListener('click', () => {
-      const text = encodeURIComponent(
-        `🌸 *|| श्री गणेशाय नमः ||* 🌸\n` +
-        `*शुभ विवाह निमंत्रण — Sakshi & Piyush*\n\n` +
-        `Dear Family & Friends,\n` +
-        `With boundless joy and warm hearts, *The Tare Family* cordially invites you to celebrate the auspicious wedding of our beloved daughter:\n` +
-        `👰 *Sakshi* with 🤵 *Piyush*\n\n` +
-        `📅 Dates: January 26 – 29, 2027\n` +
-        `📍 Venue: Maa Reva Nyas, Khargone (M.P.)\n\n` +
-        `Please join us to shower your love and blessings upon the couple! ✨\n\n` +
-        `Open our complete wedding invitation, itinerary & attire guide:\n` +
-        `${window.location.href}`
-      );
-      window.open(`https://wa.me/?text=${text}`, '_blank');
-    });
-  }
-
-  // 3. Share as the Couple (Piyush & Sakshi)
-  if (shareCoupleBtn) {
-    shareCoupleBtn.addEventListener('click', () => {
-      const text = encodeURIComponent(
-        `🌸 *Piyush & Sakshi's Royal Wedding Invitation* 🌸\n` +
-        `*Together with the Joshi & Tare Families*, we joyfully invite you to celebrate our holy union from January 26 to 29, 2027 at Maa Reva Nyas, Khargone!\n\n` +
-        `We can't wait to celebrate every ritual with you. View our wedding card & itinerary:\n` +
-        `${window.location.href}`
-      );
       window.open(`https://wa.me/?text=${text}`, '_blank');
     });
   }
